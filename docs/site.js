@@ -1,5 +1,5 @@
 // The download button, the version line and the release notes, from latest.json beside this page: the
-// same file the app reads to tell a newer MultiCut is out (desktop/scripts/write-feed.js writes it).
+// same file the app reads to tell a newer BoothSync is out (desktop/scripts/write-feed.js writes it).
 // Without latest.json (or without scripts) both buttons still work: they go to the latest release's page.
 "use strict";
 

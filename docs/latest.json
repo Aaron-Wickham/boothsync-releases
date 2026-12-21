@@ -1,10 +1,13 @@
 {
-  "version": "0.1.510",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.510/MultiCut-0.1.510-arm64.dmg",
-  "notes": "Small fixes and improvements behind the scenes.",
-  "size": 418361239,
-  "sha256": "aa1912b00b1f51a3011bfde979cfce88a8c8485c13195340c03b18cc55b6a769",
+  "product": "BoothSync",
+  "version": "0.1.517",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.517/BoothSync-0.1.517-arm64.dmg",
+  "notes": "BoothSync now keeps its settings in a folder named after it. The first time it opens, your projects and settings come along, and nothing in the old folder is changed.; BoothSync has a new icon and logo.; MultiCut is now BoothSync. Same app, new name: your projects and settings come with it.",
+  "size": 418247394,
+  "sha256": "af74c5bf5aabeb5ea9ca3e013a556df655de208430c59570fbb361042ceae7bc",
   "items": [
-    "Small fixes and improvements behind the scenes."
+    "BoothSync now keeps its settings in a folder named after it. The first time it opens, your projects and settings come along, and nothing in the old folder is changed.",
+    "BoothSync has a new icon and logo.",
+    "MultiCut is now BoothSync. Same app, new name: your projects and settings come with it."
   ]
 }

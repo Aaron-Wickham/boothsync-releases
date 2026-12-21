@@ -1,5 +1,5 @@
 {
-  "taken": "2026-11-29",
+  "taken": "2026-12-21",
   "shots": [
     {
       "name": "cuts",
@@ -192,15 +192,6 @@
           "type": "webp"
         }
       ]
-    },
-    {
-      "name": "drop",
-      "file": "drop.mp4",
-      "poster": "drop.jpg",
-      "width": 1440,
-      "height": 900,
-      "start": 270.44,
-      "alt": "The app playing through a drop: the program monitor cuts between cameras on the beat and the zoom releases on the drop."
     },
     {
       "name": "cameras",
