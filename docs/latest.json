@@ -1,15 +1,10 @@
 {
-  "version": "0.1.506",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.506/MultiCut-0.1.506-arm64.dmg",
-  "notes": "Export's buttons stay in view at every window size, and its result is shorter and easier to read.; Clip tiles always show which drop they are, even under a long song title.; Long song, camera and project names no longer get cut off or overlap other text in Drops, Clips, Motion, Cuts and the timeline",
-  "size": 418345699,
-  "sha256": "2018e22b1c4f0dd8b1596d3fd5a754fdd4607c27c6c3a82315ab22a2a02b3562",
+  "version": "0.1.510",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.510/MultiCut-0.1.510-arm64.dmg",
+  "notes": "Small fixes and improvements behind the scenes.",
+  "size": 418361239,
+  "sha256": "aa1912b00b1f51a3011bfde979cfce88a8c8485c13195340c03b18cc55b6a769",
   "items": [
-    "Export's buttons stay in view at every window size, and its result is shorter and easier to read.",
-    "Clip tiles always show which drop they are, even under a long song title.",
-    "Long song, camera and project names no longer get cut off or overlap other text in Drops, Clips, Motion, Cuts and the timeline.",
-    "The keyboard shortcut sheet lines up in one column and opens at the top.",
-    "Renaming a camera and editing the tracklist give you room to see what you type.",
-    "When the engine can't be reached, every screen says so in plain words."
+    "Small fixes and improvements behind the scenes."
   ]
 }
