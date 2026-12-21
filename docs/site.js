@@ -101,7 +101,7 @@ function clock(s) {
 }
 
 /**
- * The set strip: a real set's songs as alternating bands and its drops as amber lines, from shots/set.json
+ * The set strip: a real set's songs as alternating bands and its drops as white lines, from shots/set.json
  * (the same capture as the images, so it changes with them). Positions are fractions of the set's length.
  */
 function setStrip(set) {

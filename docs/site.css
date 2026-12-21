@@ -1,7 +1,7 @@
-/* BoothSync's website: the Booth tokens (DESIGN.md: true black, one amber, Inter), set big. Fonts from
+/* BoothSync's website: the Booth tokens (DESIGN.md: true black, black and white, Inter), set big. Fonts from
    fonts/ (Inter cut down to Latin, punctuation and arrows, ~24 KB a weight: pyftsubset, see
    docs/audit-2026-11-22.md), images from shots/ (desktop/scripts/capture-site.js takes them from the real app). Nothing loads
-   from anywhere else. The one signature is the set strip: a real set's songs and drops, amber. */
+   from anywhere else. The one signature is the set strip: a real set's songs and drops, white. */
 @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("fonts/Inter-Regular.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("fonts/Inter-Medium.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("fonts/Inter-SemiBold.woff2") format("woff2"); }
@@ -16,8 +16,8 @@
   --text: #f2f2f0;
   --text-muted: #a1a1a8;
   --text-faint: #8a8a92;
-  --accent: #ffb23e;
-  --accent-ink: #1a1000;
+  --accent: #f2f2f0;
+  --accent-ink: #070708;
   --song-a: #1d1d22;
   --song-b: #26262d;
   --font: "Inter", system-ui, sans-serif;
