@@ -1,11 +1,22 @@
 {
   "product": "BoothSync",
-  "version": "0.1.525",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.525/BoothSync-0.1.525-arm64.dmg",
-  "notes": "BoothSync is now black and white, like its new icon: the main buttons, the selected item and the playhead are white instead of amber.",
-  "size": 418245685,
-  "sha256": "cd08fab250ae5646a2d9d1e4c0951b11c41172295795075a3516b5a9ee781b31",
+  "version": "1.0.0",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.0/BoothSync-1.0.0-arm64.dmg",
+  "notes": "BoothSync has a new look and layout. Every edit step keeps the picture, the transport and the timeline in the same place, with one side panel you can drag to the left or right.; Your first cut makes itself. Pick a Look (Smooth, Club, Hype or DJ focus) and you're done, or fine-tune it and save your o",
+  "size": 418321359,
+  "sha256": "2b88d19b801f58978f8b7a456fadc4df79b29cb03349e16e651ca8e54d0acc54",
   "items": [
-    "BoothSync is now black and white, like its new icon: the main buttons, the selected item and the playhead are white instead of amber."
+    "BoothSync has a new look and layout. Every edit step keeps the picture, the transport and the timeline in the same place, with one side panel you can drag to the left or right.",
+    "Your first cut makes itself. Pick a Look (Smooth, Club, Hype or DJ focus) and you're done, or fine-tune it and save your own.",
+    "Export now leads with Save as MP4. Premiere and Resolve / Final Cut are still there, with more options: name and folder, frame rate, poster frame, YouTube description and MP3.",
+    "Clips have their own page. A clip is made for every drop, best first, and Follow the DJ keeps the DJ in a vertical frame far more reliably.",
+    "Room sound from a separate recorder (such as a Zoom H5) can be added on Import and mixed in.",
+    "Timeline rows resize and fold, zoom has fit buttons, and song sections sit on phrase lines.",
+    "Motion has more presets and full manual control.",
+    "Cameras line up more tightly with the music, including short clips.",
+    "Fixed: 25 fps Premiere exports came in stretched wide, some markers went missing in Premiere, and MP4 picture could run slightly ahead of the sound.",
+    "Loose camera files can be dropped on Import, and files from two identical cameras stay two cameras. If one lands on the wrong camera, Details has a Move to button. Undo is faster and covers more settings.",
+    "Projects you synced before this update line their cameras up more closely by themselves when you open them. Your cuts don't change.",
+    "GoPro log and DJI D-Log M footage now come out much closer to GoPro's and DJI's own colours, and club lighting keeps its detail."
   ]
 }

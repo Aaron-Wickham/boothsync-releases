@@ -1,11 +1,10 @@
-/* BoothSync's website: the Booth tokens (DESIGN.md: true black, black and white, Inter), set big. Fonts from
-   fonts/ (Inter cut down to Latin, punctuation and arrows, ~24 KB a weight: pyftsubset, see
-   docs/audit-2026-11-22.md), images from shots/ (desktop/scripts/capture-site.js takes them from the real app). Nothing loads
+/* BoothSync's website: the Booth tokens (DESIGN.md: true black, black and white, Geist), set big. Fonts from
+   fonts/ (copies of the app's own, ui/src/assets/fonts, ~40 KB a weight), images from shots/ (desktop/scripts/capture-site.js takes them from the real app). Nothing loads
    from anywhere else. The one signature is the set strip: a real set's songs and drops, white. */
-@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("fonts/Inter-Regular.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("fonts/Inter-Medium.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("fonts/Inter-SemiBold.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("fonts/Inter-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Geist"; font-weight: 400; font-display: swap; src: url("fonts/Geist-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Geist"; font-weight: 500; font-display: swap; src: url("fonts/Geist-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Geist"; font-weight: 600; font-display: swap; src: url("fonts/Geist-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-weight: 400; font-display: swap; src: url("fonts/GeistMono-Regular.woff2") format("woff2"); }
 
 :root {
   --bg: #070708;
@@ -20,7 +19,8 @@
   --accent-ink: #070708;
   --song-a: #1d1d22;
   --song-b: #26262d;
-  --font: "Inter", system-ui, sans-serif;
+  --font: "Geist", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, monospace;
   /* the rhythm: tight inside a group, generous between sections */
   --gap-tight: 12px;
   --gap: 24px;
@@ -51,8 +51,8 @@ h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 @media (max-width: 640px) { .wrap { padding-left: 16px; padding-right: 16px; } }
 
 /* type: the contrast is in size (72 vs 17), one family */
-h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; }
-h2 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -0.03em; }
+h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.02; font-weight: 600; letter-spacing: -0.035em; }
+h2 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 600; letter-spacing: -0.03em; }
 .h-small { font-size: clamp(24px, 2.6vw, 30px); letter-spacing: -0.02em; }
 h3 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
 .soft { color: var(--text-muted); }
@@ -65,7 +65,7 @@ h3 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01e
 /* header */
 .top { position: sticky; top: 0; z-index: 5; background: color-mix(in oklab, var(--bg) 82%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid color-mix(in oklab, var(--border) 60%, transparent); }
 .top-row { display: flex; align-items: center; gap: 28px; height: 60px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; letter-spacing: -0.01em; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; text-decoration: none; }
 .brand .mark { color: var(--text); }
 .nav { display: flex; gap: 26px; margin-left: auto; }
 .nav a { color: var(--text-muted); text-decoration: none; font-size: 15px; }
@@ -91,7 +91,7 @@ h3 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01e
 /* the .dmg's SHA-256 (latest.json): small, and whole on one click, to check a download with shasum */
 .checksum { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 12px; color: var(--text-faint); }
 .checksum[hidden] { display: none; }
-.checksum code { font: 12px/1.5 ui-monospace, "SF Mono", Menlo, monospace; color: var(--text-muted); overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; min-width: 0; }
+.checksum code { font: 12px/1.5 var(--mono); color: var(--text-muted); overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; min-width: 0; }
 .checksum-copy { padding: 0 6px; height: 22px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: transparent; color: var(--text-muted); font: 500 12px var(--font); cursor: pointer; }
 .checksum-copy:hover { color: var(--text); }
 
@@ -148,7 +148,7 @@ h3 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01e
 .step:nth-child(even) .step-text { order: 2; }
 .step-text { display: flex; flex-direction: column; gap: var(--gap-tight); }
 .step-n { font-size: 14px; font-weight: 600; color: var(--text-faint); font-variant-numeric: tabular-nums; letter-spacing: 0.04em; }
-.step h3 { font-size: clamp(26px, 2.4vw, 32px); letter-spacing: -0.02em; font-weight: 700; }
+.step h3 { font-size: clamp(26px, 2.4vw, 32px); letter-spacing: -0.02em; font-weight: 600; }
 .step p { color: var(--text-muted); }
 @media (max-width: 900px) {
   .steps { gap: 72px; margin-top: 48px; }
@@ -209,10 +209,10 @@ details p { color: var(--text-muted); padding-bottom: 18px; max-width: 560px; fo
 .parts .what { font-weight: 500; }
 .parts .lic { text-align: right; font-size: 15px; max-width: 320px; }
 .parts .who { grid-column: 1 / -1; font-size: 14px; color: var(--text-muted); }
-.parts code { font: 13px/1.5 ui-monospace, "SF Mono", Menlo, monospace; color: var(--text-faint); overflow-wrap: anywhere; }
+.parts code { font: 13px/1.5 var(--mono); color: var(--text-faint); overflow-wrap: anywhere; }
 .parts a, .licences p a { color: var(--text-muted); }
 .licences details p, .licences details pre { max-width: none; }
-.licences pre { margin: 0 0 18px; white-space: pre-wrap; font: 13px/1.55 ui-monospace, "SF Mono", Menlo, monospace; color: var(--text-muted); }
+.licences pre { margin: 0 0 18px; white-space: pre-wrap; font: 13px/1.55 var(--mono); color: var(--text-muted); }
 @media (max-width: 600px) { .parts li { grid-template-columns: minmax(0, 1fr); } .parts .lic { text-align: left; color: var(--text-muted); } }
 
 /* the strip's scale marks: placed by class (no inline styles under the page's security policy) */
