@@ -1,22 +1,13 @@
 {
   "product": "BoothSync",
-  "version": "1.0.0",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.0/BoothSync-1.0.0-arm64.dmg",
-  "notes": "BoothSync has a new look and layout. Every edit step keeps the picture, the transport and the timeline in the same place, with one side panel you can drag to the left or right.; Your first cut makes itself. Pick a Look (Smooth, Club, Hype or DJ focus) and you're done, or fine-tune it and save your o",
-  "size": 418321359,
-  "sha256": "2b88d19b801f58978f8b7a456fadc4df79b29cb03349e16e651ca8e54d0acc54",
+  "version": "1.0.1",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.1/BoothSync-1.0.1-arm64.dmg",
+  "notes": "The update prompt's summary no longer stops mid-word. The BoothSync website has a new design, new pictures of the app and a working drop video. The undo shortcut's description in the shortcuts list now says what it covers.",
+  "size": 418239547,
+  "sha256": "470eb10b76bc4931d2f67eab0e7333dd2a06c94b7b1b8823dc73a4888db4ea4b",
   "items": [
-    "BoothSync has a new look and layout. Every edit step keeps the picture, the transport and the timeline in the same place, with one side panel you can drag to the left or right.",
-    "Your first cut makes itself. Pick a Look (Smooth, Club, Hype or DJ focus) and you're done, or fine-tune it and save your own.",
-    "Export now leads with Save as MP4. Premiere and Resolve / Final Cut are still there, with more options: name and folder, frame rate, poster frame, YouTube description and MP3.",
-    "Clips have their own page. A clip is made for every drop, best first, and Follow the DJ keeps the DJ in a vertical frame far more reliably.",
-    "Room sound from a separate recorder (such as a Zoom H5) can be added on Import and mixed in.",
-    "Timeline rows resize and fold, zoom has fit buttons, and song sections sit on phrase lines.",
-    "Motion has more presets and full manual control.",
-    "Cameras line up more tightly with the music, including short clips.",
-    "Fixed: 25 fps Premiere exports came in stretched wide, some markers went missing in Premiere, and MP4 picture could run slightly ahead of the sound.",
-    "Loose camera files can be dropped on Import, and files from two identical cameras stay two cameras. If one lands on the wrong camera, Details has a Move to button. Undo is faster and covers more settings.",
-    "Projects you synced before this update line their cameras up more closely by themselves when you open them. Your cuts don't change.",
-    "GoPro log and DJI D-Log M footage now come out much closer to GoPro's and DJI's own colours, and club lighting keeps its detail."
+    "The update prompt's summary no longer stops mid-word.",
+    "The BoothSync website has a new design, new pictures of the app and a working drop video.",
+    "The undo shortcut's description in the shortcuts list now says what it covers."
   ]
 }

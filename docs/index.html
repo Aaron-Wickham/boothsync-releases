@@ -5,26 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
-<title>BoothSync · Multicam DJ sets, cut on every drop</title>
-<meta name="description" content="BoothSync edits multicam DJ sets on your Mac: it syncs every camera to the mixer recording, finds the drops, cuts on the beat and saves the set as an MP4, plus vertical clips for socials.">
+<title>BoothSync: free Mac app that edits multicam DJ sets</title>
+<meta name="description" content="BoothSync lines up your cameras with the mixer recording, finds the drops and cuts the video on the beat. It also makes a vertical clip for every drop. Free for Mac.">
 <link rel="canonical" href="https://aaron-wickham.github.io/boothsync-releases/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BoothSync">
 <meta property="og:url" content="https://aaron-wickham.github.io/boothsync-releases/">
-<meta property="og:title" content="BoothSync · Multicam DJ sets, cut on every drop">
-<meta property="og:description" content="Every camera synced to the mixer. Every drop found. The edit cut on the beat and saved as an MP4.">
-<meta property="og:image" content="https://aaron-wickham.github.io/boothsync-releases/shots/cameras-1440.jpg">
-<meta property="og:image:width" content="1440">
-<meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="BoothSync on a real set: both cameras side by side on the same moment, the song map with every drop, and the cut on one timeline.">
+<meta property="og:title" content="BoothSync: free Mac app that edits multicam DJ sets">
+<meta property="og:description" content="BoothSync lines up your cameras with the mixer recording, finds the drops and cuts the video on the beat. It also makes a vertical clip for every drop. Free for Mac.">
+<meta property="og:image" content="https://aaron-wickham.github.io/boothsync-releases/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BoothSync: multicam DJ sets, cut on the beat. Free for Mac, by Synced Up.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BoothSync · Multicam DJ sets, cut on every drop">
-<meta name="twitter:description" content="Every camera synced to the mixer. Every drop found. The edit cut on the beat and saved as an MP4.">
-<meta name="twitter:image" content="https://aaron-wickham.github.io/boothsync-releases/shots/cameras-1440.jpg">
-<meta name="theme-color" content="#070708">
+<meta name="twitter:title" content="BoothSync: free Mac app that edits multicam DJ sets">
+<meta name="twitter:description" content="BoothSync lines up your cameras with the mixer recording, finds the drops and cuts the video on the beat. It also makes a vertical clip for every drop. Free for Mac.">
+<meta name="twitter:image" content="https://aaron-wickham.github.io/boothsync-releases/og.jpg">
+<meta name="twitter:image:alt" content="BoothSync: multicam DJ sets, cut on the beat. Free for Mac, by Synced Up.">
+<meta name="theme-color" content="#111111">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="shots/drop.jpg" as="image">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -32,292 +35,322 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="./" aria-label="BoothSync, home">
-      <svg width="23.43" height="22" viewBox="31.74 37.63 192.51 180.74" aria-hidden="true" class="mark"><g fill="currentColor"><path d="M73.22,96.26 L105.29,96.26 A11.78,11.78 0 0 0 105.29,72.7 L73.22,72.7 A11.78,11.78 0 0 0 73.22,96.26 Z"/><path d="M167.75,96.26 L200.7,96.26 A11.78,11.78 0 0 0 200.7,72.7 L167.75,72.7 A11.78,11.78 0 0 0 167.75,96.26 Z"/><path d="M55.3,139.78 L96.77,139.78 A11.78,11.78 0 0 0 96.77,116.22 L55.3,116.22 A11.78,11.78 0 0 0 55.3,139.78 Z"/><path d="M159.23,139.78 L200.7,139.78 A11.78,11.78 0 0 0 200.7,116.22 L159.23,116.22 A11.78,11.78 0 0 0 159.23,139.78 Z"/><path d="M78.34,183.3 L88.25,183.3 A11.78,11.78 0 0 0 88.25,159.74 L78.34,159.74 A11.78,11.78 0 0 0 78.34,183.3 Z"/><path d="M150.71,183.3 L200.7,183.3 A11.78,11.78 0 0 0 200.7,159.74 L150.71,159.74 A11.78,11.78 0 0 0 150.71,183.3 Z"/><path d="M135.55,54.79 L107.39,198.66 A6.66,6.66 0 0 0 120.45,201.21 L148.61,57.34 A6.66,6.66 0 0 0 135.55,54.79 Z"/></g></svg>
-      <span>BoothSync</span>
-    </a>
+    <a class="brand" href="./"><img src="brand/lockup-horizontal-white.svg" width="176" height="32" alt="BoothSync, home"></a>
     <nav class="nav" aria-label="On this page">
-      <a href="#why">Why</a>
       <a href="#how">How it works</a>
-      <a href="#inside">Under the hood</a>
-      <a href="#premiere">Export</a>
-      <a href="#faq">FAQ</a>
+      <a href="#looks">Looks</a>
+      <a href="#clips">Clips</a>
+      <a href="#faq">Questions</a>
     </nav>
-    <a class="btn-quiet top-dl" href="#download-band">Download</a>
+    <a class="btn-quiet top-dl" href="#download-band">Download free</a>
   </div>
 </header>
 
 <main id="main">
-  <!-- 1. The promise -->
-  <section class="hero">
-    <div class="wrap hero-text">
-      <p class="eyebrow">For multicam DJ sets</p>
-      <h1><span class="line">Every camera. Every drop.</span><br><span class="line soft">Cut on the beat.</span></h1>
-      <p class="lede">You filmed the set on two cameras or more. BoothSync lines every one of them up with the mixer recording, finds the drops, and builds the multicam edit on the beat. Save it as an MP4 and upload it.</p>
-      <div class="cta">
-        <a class="download" id="download" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>
-          <span id="download-label">Download for Mac</span>
-        </a>
-        <a class="link-arrow" href="#how">See how it works</a>
+  <!-- 1. What it is, and the app playing through a real drop (retaken each release) -->
+  <section class="wrap hero">
+    <h1>Multicam DJ sets,<br>cut on the beat</h1>
+    <div class="hero-row">
+      <p class="lede">BoothSync lines up your cameras with the mixer recording, finds the drops and cuts the video. It also makes a vertical clip for every drop.</p>
+      <div class="get">
+        <div class="actions">
+          <a class="pill" id="download" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest"><span id="download-label">Download free for Mac</span></a>
+          <a class="pill pill-line" id="watch" href="#stage">Watch a drop with sound</a>
+        </div>
+        <p class="label meta" id="meta"><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
       </div>
-      <p class="meta" id="meta"><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
-      <p class="checksum" id="checksum" hidden><span class="checksum-label">SHA-256</span> <code id="checksum-value" title="Check the download with: shasum -a 256 BoothSync-*.dmg"></code> <button type="button" class="checksum-copy" id="checksum-copy">Copy</button></p>
     </div>
-    <div class="wrap hero-stage">
-      <figure class="window">
-        <picture>
-          <source type="image/webp" srcset="shots/cameras-1440.webp 1440w, shots/cameras.webp 2880w" sizes="(min-width: 1200px) 1136px, calc(100vw - 32px)">
-          <img src="shots/cameras.jpg" srcset="shots/cameras-1440.jpg 1440w, shots/cameras.jpg 2880w" sizes="(min-width: 1200px) 1136px, calc(100vw - 32px)" width="2880" height="1800" alt="BoothSync's Cuts step on a real set: both cameras side by side on the same moment, the song map with every drop, the cut and each camera's footage on one timeline." fetchpriority="high" decoding="async">
-        </picture>
-      </figure>
-      <figure class="phone" aria-label="A vertical clip">
-        <div class="phone-screen" role="img" aria-label="A 9:16 clip from the same set, framed on the DJ"></div>
-        <figcaption>9:16 clip, framed on the DJ</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 2. The signature: one real set -->
-  <section class="wrap set" aria-labelledby="set-title">
-    <div class="set-head">
-      <h2 id="set-title" class="h-small">One real set, read by BoothSync</h2>
-      <p class="set-facts" id="set-facts"><span>#013</span><span>33:44</span><span>15 songs</span><span>23 drops</span><span>140 BPM</span></p>
-    </div>
-    <div class="strip" id="strip" role="img" aria-label="The set's 15 songs as a strip across its 33 minutes, with its 23 drops marked."></div>
-    <div class="strip-scale" id="strip-scale" aria-hidden="true"></div>
-    <p class="caption" id="set-caption">Every song and drop above came from the audio alone, in minutes on an Apple silicon Mac. Then the whole edit, each cut on a beat, in under a second.</p>
-  </section>
-
-  <!-- 2b. The video: a drop as the app cuts it, retaken each release -->
-  <section class="wrap watch" aria-labelledby="watch-title">
-    <p class="eyebrow">Watch it cut</p>
-    <h2 id="watch-title">One drop, cut on the beat.</h2>
-    <figure class="window watch-frame">
-      <video id="drop-video" src="shots/drop.mp4" poster="shots/drop.jpg" width="1440" height="900" muted loop playsinline controls preload="none"
-        aria-label="BoothSync playing through a drop of a real set: the program monitor cuts between both cameras on the beat as the cuts slide past the playhead."></video>
-      <div class="video-controls" id="video-controls" hidden>
-        <button type="button" class="video-btn" id="playpause">Play</button>
-        <button type="button" class="video-btn" id="sound" aria-pressed="false">Sound on</button>
+    <figure class="stage" id="stage">
+      <!-- the camera tag, once: the set's own clock while the drop plays (site.js), from shots/shots.json -->
+      <div class="label tag-row" aria-hidden="true">
+        <span class="tag">REC<span class="dot"></span></span>
+        <span id="timecode">00:10:48</span>
+        <span class="tag-set">Friday Night Set</span>
       </div>
+      <div class="window shot">
+        <video id="drop-video" src="shots/drop.mp4" poster="shots/drop.jpg" width="1440" height="900" muted loop playsinline controls preload="none"
+          aria-label="BoothSync playing through a drop of a real set. The picture switches between cameras on the beat while the cuts slide past on the timeline."></video>
+      </div>
+      <figcaption class="stage-foot">
+        <span>The app playing one drop of a 44-minute set filmed on three cameras.</span>
+        <span class="video-controls" id="video-controls" role="group" aria-label="The app playing a drop" hidden>
+          <button type="button" class="video-btn" id="playpause">Play</button>
+          <button type="button" class="video-btn" id="sound" aria-pressed="false">Sound on</button>
+        </span>
+      </figcaption>
     </figure>
-    <p class="caption">A drop from the set above, in the app as it is today. Each cut lands on a beat; the sound is the mixer recording.</p>
   </section>
 
-  <!-- 3. Why -->
-  <section class="wrap why" id="why" aria-labelledby="why-title">
-    <p class="eyebrow">Why BoothSync</p>
-    <h2 id="why-title">A DJ set isn't a wedding or a podcast.</h2>
-    <p class="lede narrow">General editors treat it like one. BoothSync knows the music: where the beat is, where the drop lands, which camera has the DJ when it does.</p>
-    <div class="why-grid">
-      <article class="why-card">
-        <span class="why-k">The cameras drift</span>
-        <h3>Synced to the mixer, not to each other</h3>
-        <p>GoPros overheat, restart and split files. Every recording is matched to the mixer recording, drift included. On our test set every check point landed within one frame.</p>
-      </article>
-      <article class="why-card">
-        <span class="why-k">The drops are the moments</span>
-        <h3>Found in the music, checked by you</h3>
-        <p>BoothSync listens to the bass and the kick coming back to find each drop. You hear every one and answer yes or no; the edit is built around the ones you keep.</p>
-      </article>
-      <article class="why-card">
-        <span class="why-k">Cutting by hand takes all night</span>
-        <h3>Cut on the beat, every time</h3>
-        <p>Cuts land on beats and kicks, never on a beat it isn't sure of. Pick the camera mix; lock, move or re-pick any cut. A 33-minute set is cut in under a second.</p>
-      </article>
+  <!-- 2. Sync: the brand's four-tile grid. The stills are one moment of the set from every camera; each tag is in shots/shots.json -->
+  <section class="wrap cams" aria-labelledby="cams-title">
+    <div class="head">
+      <h2 id="cams-title">Every camera in time with the mixer</h2>
+      <p class="lede">BoothSync matches the sound each camera recorded to your mixer recording. These three pictures are the same moment of one set.</p>
+    </div>
+    <div class="grid">
+      <figure class="cam">
+        <picture>
+          <source type="image/webp" srcset="shots/cam-1-1440.webp 1440w, shots/cam-1.webp 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)">
+          <img src="shots/cam-1.jpg" srcset="shots/cam-1-1440.jpg 1440w, shots/cam-1.jpg 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)" width="1920" height="1080" alt="Camera 1 at the same moment of the set: a wide view of the DJ and the booth." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="label tag" id="cam-1-tag">GOPRO 1 / Wide</figcaption>
+      </figure>
+      <figure class="cam">
+        <picture>
+          <source type="image/webp" srcset="shots/cam-2-1440.webp 1440w, shots/cam-2.webp 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)">
+          <img src="shots/cam-2.jpg" srcset="shots/cam-2-1440.jpg 1440w, shots/cam-2.jpg 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)" width="1920" height="1080" alt="Camera 2 at the same moment of the set: from the side of the booth." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="label tag" id="cam-2-tag">GOPRO 2 / Booth side</figcaption>
+      </figure>
+      <figure class="cam">
+        <picture>
+          <source type="image/webp" srcset="shots/cam-3-1440.webp 1440w, shots/cam-3.webp 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)">
+          <img src="shots/cam-3.jpg" srcset="shots/cam-3-1440.jpg 1440w, shots/cam-3.jpg 1920w" sizes="(min-width: 1360px) 633px, (min-width: 641px) calc(50vw - 48px), calc(50vw - 28px)" width="1920" height="1080" alt="Camera 3 at the same moment of the set: facing the DJ." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="label tag" id="cam-3-tag">POCKET 3 / DJ face</figcaption>
+      </figure>
+      <div class="tile">
+        <p class="label">Sync / 3 cameras</p>
+        <p class="tile-line">All 3 cameras are in time with the music</p>
+      </div>
     </div>
   </section>
 
-  <!-- 4. How it works -->
-  <section class="how" id="how" aria-labelledby="how-title">
-    <div class="wrap">
-      <p class="eyebrow">How it works</p>
-      <h2 id="how-title">Seven steps from the folder to a finished video.</h2>
+  <!-- 3. What BoothSync makes: a saved clip. It waits for Play, then plays with its sound (site.js) -->
+  <section class="wrap result" id="result" aria-labelledby="result-title">
+    <div class="result-text">
+      <h2 id="result-title">A finished clip from the same set</h2>
+      <p class="lede">These are 30 seconds of a vertical clip BoothSync saved. It is cut between the three cameras on the beat, and the sound is the mixer recording.</p>
     </div>
-    <ol class="wrap steps">
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">01</span>
-          <h3>Import</h3>
-          <p>Point it at the set folder: the mixer recording and each camera's files. Split camera chapters are joined, and the tracklist names every song.</p>
-        </div>
-        <figure class="window">
+    <div class="phone">
+      <video id="result-video" src="shots/result.mp4" poster="shots/result.jpg" width="720" height="1280" loop playsinline controls preload="none"
+        aria-label="A finished vertical clip: the DJ through a drop, cut between the cameras on the beat, with the mixer's sound."></video>
+      <div class="video-controls" id="result-controls" role="group" aria-label="The finished clip" hidden>
+        <button type="button" class="video-btn video-btn-main" id="result-playpause">Play</button>
+        <button type="button" class="video-btn" id="result-sound" aria-pressed="true">Sound off</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The drops of one real set, drawn from shots/set.json -->
+  <section class="wrap set" aria-labelledby="set-title">
+    <h2 id="set-title">Drops found from the music</h2>
+    <p class="label set-facts" id="set-facts"><span>Friday Night Set</span><span>44:30</span><span>13 songs</span><span>8 drops</span><span>131 BPM</span></p>
+    <div class="strip" id="strip" role="img" aria-label="The set's 13 songs as a strip across its 44 minutes, with its 8 drops marked."></div>
+    <div class="label strip-scale" id="strip-scale" aria-hidden="true"></div>
+    <p class="caption" id="set-caption">Each red line is a drop. BoothSync found them from the music alone, in under 5 minutes on an Apple silicon Mac, then made 769 cuts.</p>
+  </section>
+
+  <!-- 5. How it works: a list of seven steps; site.js turns it into a row of step names over one large screen -->
+  <section class="wrap how" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">Seven steps from camera files to finished video</h2>
+    <div class="tabs" id="step-tabs" role="tablist" aria-labelledby="how-title" hidden></div>
+    <ol class="steps" id="steps">
+      <li class="step" id="step-import">
+        <h3>Import</h3>
+        <p class="step-line">Drop in the folder that holds the set. BoothSync sorts it into music, cameras and room sound.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/import-1440.webp 1440w, shots/import.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/import.jpg" srcset="shots/import-1440.jpg 1440w, shots/import.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Import step: the mixer recording, both cameras and the tracklist from the set folder." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/import-1440.webp 1440w, shots/import.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/import.jpg" srcset="shots/import-1440.jpg 1440w, shots/import.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Import step: the mixer recording and three cameras, each marked Ready." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">02</span>
-          <h3>Sync</h3>
-          <p>Each recording is lined up with the mixer recording, drift corrected and checked against the camera clock. Each one reads In time, or asks you to look.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-sync">
+        <h3>Sync</h3>
+        <p class="step-line">A green dot and In time mean a camera is lined up. Press Play to check and watch the hands.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/sync-1440.webp 1440w, shots/sync.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/sync.jpg" srcset="shots/sync-1440.jpg 1440w, shots/sync.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Sync step: every camera recording lined up with the mixer recording, each marked In time." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/sync-1440.webp 1440w, shots/sync.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/sync.jpg" srcset="shots/sync-1440.jpg 1440w, shots/sync.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Sync step: all three cameras marked In time, with a picture to play and check." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">03</span>
-          <h3>Drops</h3>
-          <p>The music is analysed: beats, bars, songs and the drops. You hear each drop on the picture and answer yes or no. Missed one? Mark it with D.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-drops">
+        <h3>Drops</h3>
+        <p class="step-line">Each drop gets a card that asks if it is one. Answer yes or no, or press D to mark one it missed.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/drops-1440.webp 1440w, shots/drops.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/drops.jpg" srcset="shots/drops-1440.jpg 1440w, shots/drops.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Drops step: a drop to check with yes or no, the song map and the mixer's waveform." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/drops-1440.webp 1440w, shots/drops.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/drops.jpg" srcset="shots/drops-1440.jpg 1440w, shots/drops.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Drops step: the picture on a drop, the timeline with each drop in red, and a list asking whether each one is a drop." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">04</span>
-          <h3>Cuts</h3>
-          <p>The multicam edit, cut on the beat with the camera mix you set, per song or per drop if you like. Where a camera runs out of picture another takes over: never a black frame.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-cuts">
+        <h3>Cuts</h3>
+        <p class="step-line">BoothSync makes the first cut. Click any cut to change its camera or length.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/cuts-1440.webp 1440w, shots/cuts.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/cuts.jpg" srcset="shots/cuts-1440.jpg 1440w, shots/cuts.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Cuts step: the program monitor on a drop, the song map and the cut on the beat." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/cuts-1440.webp 1440w, shots/cuts.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/cuts.jpg" srcset="shots/cuts-1440.jpg 1440w, shots/cuts.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Cuts step: the DJ on camera as a drop lands, with every cut on the timeline below." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">05</span>
-          <h3>Motion</h3>
-          <p>Slow zooms that build into each drop and release on it, per camera: full, half or off. One setting means the same at every energy.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-motion">
+        <h3>Motion</h3>
+        <p class="step-line">Eight presets add zooms and hits, from Still to Strobe.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/motion-1440.webp 1440w, shots/motion.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/motion.jpg" srcset="shots/motion-1440.jpg 1440w, shots/motion.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Motion step: zooms that build into each drop, set per drop." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/motion-1440.webp 1440w, shots/motion.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/motion.jpg" srcset="shots/motion-1440.jpg 1440w, shots/motion.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Motion step: presets such as Still and Subtle beside the picture." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">06</span>
-          <h3>Export</h3>
-          <p>Save as MP4 writes the whole set, with the mixer audio and matched colour. Add the crowd from the room camera if you want it. To keep editing, send the cut to Premiere, Resolve or Final Cut.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-export">
+        <h3>Export</h3>
+        <p class="step-line">Save as MP4 makes the finished video from your original files.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Export step: the set's start and end, sound, colour and YouTube chapters, with the export buttons under them." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Export step: the start and end of the set, the room sound, and the Save as MP4 button." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
-      <li class="step">
-        <div class="step-text">
-          <span class="step-n">07</span>
-          <h3>Clips</h3>
-          <p>Vertical 9:16 clips around every drop, framed to follow the DJ, cut and zoomed like the set. Save one, or all of them, as MP4s.</p>
-        </div>
-        <figure class="window">
+      <li class="step" id="step-clips">
+        <h3>Clips</h3>
+        <p class="step-line">Each drop becomes a vertical clip for Reels, TikTok and Shorts.</p>
+        <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/clip-1440.webp 1440w, shots/clip.webp 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)">
-            <img src="shots/clip.jpg" srcset="shots/clip-1440.jpg 1440w, shots/clip.jpg 2880w" sizes="(min-width: 1200px) 720px, (min-width: 900px) 62vw, calc(100vw - 32px)" width="2880" height="1800" alt="A vertical clip around a drop: the 9:16 frame on the DJ and the clip's own cuts." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Clips step: eight vertical clips of the DJ, the best ones first, with Save all clips at the top." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
     </ol>
   </section>
 
-  <!-- 5. Under the hood -->
-  <section class="wrap inside" id="inside" aria-labelledby="inside-title">
-    <p class="eyebrow">Under the hood</p>
-    <h2 id="inside-title">Built on the audio. Checked on real sets.</h2>
-    <dl class="facts">
-      <div class="fact"><dt>Sync</dt><dd>Each camera's sound is matched to the mixer recording across the whole set, drift included. On our test set, every check point was within one frame (33 ms).</dd></div>
-      <div class="fact"><dt>Beat grid</dt><dd>A beat tracker maps every beat and bar; kick hits back it up where the beat is unclear. Stretches it isn't sure of are marked, and no cut lands on them.</dd></div>
-      <div class="fact"><dt>Drops</dt><dd>The mix is split into stems, so BoothSync hears the bass and the kick come back. Each drop is timed to the bar it lands on.</dd></div>
-      <div class="fact"><dt>Never black</dt><dd>Cameras stop, restart and run out. The edit always has picture: another camera takes over, and where none has any, a frame holds.</dd></div>
-      <div class="fact"><dt>Apple silicon</dt><dd>Analysis runs on the Mac's GPU. A 33-minute set: about four minutes to analyse, under a second to cut.</dd></div>
-      <div class="fact"><dt>Private</dt><dd>Everything runs on your Mac. Your footage and your music never leave it, and your original files are never changed.</dd></div>
+  <!-- 6. Looks: the same stretch of music, cut four ways -->
+  <section class="light looks" id="looks" aria-labelledby="looks-title">
+  <div class="wrap">
+    <h2 id="looks-title">Four Looks for the first cut</h2>
+    <ul class="look-list">
+      <li class="look">
+        <h3>Smooth</h3>
+        <p>Long shots, gentle</p>
+        <svg class="rhythm" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><rect class="cam-0" x="1.5" y="0" width="167" height="40"/><rect class="cam-1" x="171.5" y="0" width="147" height="40"/><rect class="cam-2" x="321.5" y="0" width="177" height="40"/><rect class="cam-0" x="501.5" y="0" width="147" height="40"/><rect class="cam-1" x="651.5" y="0" width="187" height="40"/><rect class="cam-2" x="841.5" y="0" width="157" height="40"/><rect class="drop" x="497" y="0" width="6" height="40"/></svg>
+      </li>
+      <li class="look">
+        <h3>Club</h3>
+        <p>Faster on drops</p>
+        <svg class="rhythm" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><rect class="cam-0" x="1.5" y="0" width="127" height="40"/><rect class="cam-1" x="131.5" y="0" width="107" height="40"/><rect class="cam-2" x="241.5" y="0" width="127" height="40"/><rect class="cam-0" x="371.5" y="0" width="127" height="40"/><rect class="cam-1" x="501.5" y="0" width="47" height="40"/><rect class="cam-2" x="551.5" y="0" width="47" height="40"/><rect class="cam-0" x="601.5" y="0" width="57" height="40"/><rect class="cam-2" x="661.5" y="0" width="47" height="40"/><rect class="cam-1" x="711.5" y="0" width="47" height="40"/><rect class="cam-0" x="761.5" y="0" width="117" height="40"/><rect class="cam-2" x="881.5" y="0" width="117" height="40"/><rect class="drop" x="497" y="0" width="6" height="40"/></svg>
+      </li>
+      <li class="look">
+        <h3>Hype</h3>
+        <p>Fast, flips into drops</p>
+        <svg class="rhythm" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><rect class="cam-0" x="1.5" y="0" width="77" height="40"/><rect class="cam-1" x="81.5" y="0" width="67" height="40"/><rect class="cam-2" x="151.5" y="0" width="77" height="40"/><rect class="cam-0" x="231.5" y="0" width="67" height="40"/><rect class="cam-1" x="301.5" y="0" width="67" height="40"/><rect class="cam-2" x="371.5" y="0" width="47" height="40"/><rect class="cam-0" x="421.5" y="0" width="23" height="40"/><rect class="cam-1" x="447.5" y="0" width="15" height="40"/><rect class="cam-2" x="465.5" y="0" width="15" height="40"/><rect class="cam-1" x="483.5" y="0" width="15" height="40"/><rect class="cam-0" x="501.5" y="0" width="25" height="40"/><rect class="cam-1" x="529.5" y="0" width="25" height="40"/><rect class="cam-2" x="557.5" y="0" width="21" height="40"/><rect class="cam-0" x="581.5" y="0" width="25" height="40"/><rect class="cam-2" x="609.5" y="0" width="25" height="40"/><rect class="cam-1" x="637.5" y="0" width="21" height="40"/><rect class="cam-0" x="661.5" y="0" width="27" height="40"/><rect class="cam-1" x="691.5" y="0" width="25" height="40"/><rect class="cam-2" x="719.5" y="0" width="29" height="40"/><rect class="cam-0" x="751.5" y="0" width="47" height="40"/><rect class="cam-1" x="801.5" y="0" width="57" height="40"/><rect class="cam-2" x="861.5" y="0" width="67" height="40"/><rect class="cam-0" x="931.5" y="0" width="67" height="40"/><rect class="drop" x="497" y="0" width="6" height="40"/></svg>
+      </li>
+      <li class="look">
+        <h3>DJ focus</h3>
+        <p>Mostly on the DJ</p>
+        <svg class="rhythm" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><rect class="cam-2" x="1.5" y="0" width="197" height="40"/><rect class="cam-0" x="201.5" y="0" width="57" height="40"/><rect class="cam-2" x="261.5" y="0" width="237" height="40"/><rect class="cam-2" x="501.5" y="0" width="67" height="40"/><rect class="cam-1" x="571.5" y="0" width="37" height="40"/><rect class="cam-2" x="611.5" y="0" width="127" height="40"/><rect class="cam-0" x="741.5" y="0" width="57" height="40"/><rect class="cam-2" x="801.5" y="0" width="197" height="40"/><rect class="drop" x="497" y="0" width="6" height="40"/></svg>
+      </li>
+    </ul>
+    <p class="caption">This is a sketch. Each block is a shot, each shade is a camera and the red line is the drop. You can fine-tune any Look and save it as your own.</p>
+  </div>
+  </section>
+
+  <!-- 7. Clips: both pictures are cut from the app's own screens (site.css, .crop) -->
+  <section class="wrap clips" id="clips" aria-labelledby="clips-title">
+    <div class="head">
+      <h2 id="clips-title">A vertical clip for every drop</h2>
+      <p class="lede">BoothSync puts the best ones first. Save one clip, or all of them together.</p>
+    </div>
+    <div class="crop crop-row">
+      <picture>
+        <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1325px, (min-width: 641px) 97vw, 230vw">
+        <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1325px, (min-width: 641px) 97vw, 230vw" width="2880" height="1800" alt="Seven vertical clips from one set, each framed on the DJ under different club lights." loading="lazy" decoding="async">
+      </picture>
+    </div>
+    <div class="follow">
+      <div class="crop crop-phone">
+        <picture>
+          <source type="image/webp" srcset="shots/clip-1440.webp 1440w, shots/clip.webp 2880w" sizes="(min-width: 901px) 1820px, 1500px">
+          <img src="shots/clip.jpg" srcset="shots/clip-1440.jpg 1440w, shots/clip.jpg 2880w" sizes="(min-width: 901px) 1820px, 1500px" width="2880" height="1800" alt="One clip in the app. A dashed box tracks the DJ, labelled Following the DJ." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="follow-text">
+        <h3>Follow the DJ</h3>
+        <p>The 9:16 frame moves to keep the DJ in the shot. If it follows someone else, you click the right person.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. The rest of 1.0 -->
+  <section class="wrap split also" aria-labelledby="also-title">
+    <h2 id="also-title">More in version 1.0</h2>
+    <dl class="rows">
+      <div><dt>Room sound</dt><dd>Add a separate recorder, such as a Zoom H5, and mix the crowd in.</dd></div>
+      <div><dt>Other editors</dt><dd>Export the cut to Premiere, or as a file for Resolve and Final Cut.</dd></div>
+      <div><dt>Private</dt><dd>Your footage and your music never leave your Mac. Your original files are never changed.</dd></div>
     </dl>
   </section>
 
-  <!-- 6. The finished video, and the editors -->
-  <section class="wrap premiere" id="premiere" aria-labelledby="premiere-title">
-    <div class="split">
-      <div>
-        <p class="eyebrow">The finished set</p>
-        <h2 id="premiere-title">An MP4, ready to upload.</h2>
-        <ul class="ticks">
-          <li>The whole set as one video, made from your original files</li>
-          <li>The mixer recording as the sound, with the crowd from the room camera under it if you like</li>
-          <li>Colour matched between cameras</li>
-          <li>YouTube chapters, ready to paste</li>
-          <li>Vertical clips as their own MP4s</li>
-          <li>A Premiere project with every song and drop as a marker, or a file for Resolve and Final Cut, if you want to keep editing</li>
-        </ul>
-      </div>
-      <figure class="window">
-          <picture>
-            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1200px) 626px, (min-width: 900px) 55vw, calc(100vw - 32px)">
-            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1200px) 626px, (min-width: 900px) 55vw, calc(100vw - 32px)" width="2880" height="1800" alt="The Export step, with the buttons that save the set or send it to an editor." loading="lazy" decoding="async">
-          </picture>
-        </figure>
+  <!-- 9. Needs and questions -->
+  <section class="wrap split needs" aria-labelledby="needs-title">
+    <h2 id="needs-title">What you need</h2>
+    <ul class="rows">
+      <li>A Mac with Apple silicon (M1 or newer), on macOS 13 or later</li>
+      <li>The recording from your mixer, for the whole set</li>
+      <li>The files from two cameras or more, ideally one folder per camera</li>
+      <li>An internet connection for your first set, to download one 84 MB file</li>
+    </ul>
+  </section>
+
+  <section class="wrap split faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <div class="rows">
+      <details><summary>macOS says it can't check the app</summary><p>BoothSync isn't signed with Apple yet. Open System Settings › Privacy &amp; Security and choose Open Anyway. You do this once for every update you install.</p></details>
+      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download what it needs to analyse music, and to read a SoundCloud tracklist if you give it a link.</p></details>
+      <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3.</p></details>
+      <details><summary>Do I need the mixer recording?</summary><p>Yes. Every camera is lined up with it, and it is the sound of the finished video.</p></details>
+      <details><summary>Can I keep editing somewhere else?</summary><p>Yes. The Premiere export is tested in Premiere. The file for Resolve and Final Cut hasn't been tested inside those apps yet.</p></details>
+      <details><summary>Is there a Windows or Intel version?</summary><p>No. BoothSync runs on Apple silicon Macs only.</p></details>
     </div>
   </section>
 
-  <!-- 7. Needs + FAQ -->
-  <section class="wrap faq" id="faq" aria-labelledby="faq-title">
-    <div class="split split-top">
-      <div>
-        <p class="eyebrow">What you need</p>
-        <h2 class="h-small">A Mac and the recordings.</h2>
-        <ul class="ticks">
-          <li>A Mac with Apple silicon (M1 or newer), macOS 13 or later</li>
-          <li>The recording from your mixer</li>
-          <li>Each camera's files, as they came off the card</li>
-          <li>Premiere, Resolve or Final Cut only if you want to keep editing</li>
-        </ul>
-      </div>
-      <div>
-        <h2 id="faq-title" class="h-small">Questions</h2>
-        <details><summary>Which cameras work?</summary><p>Any camera that records sound: BoothSync syncs by the sound it hears. It's tested on GoPro HERO13 Blacks, including files split into chapters and cameras that restarted mid-set.</p></details>
-        <details><summary>How many cameras?</summary><p>As many as you filmed with. Sets are tested on two; the number keys put any of the first six on a cut.</p></details>
-        <details><summary>Do I need the mixer recording?</summary><p>Yes. It's the clock everything syncs to and the sound of the finished edit.</p></details>
-        <details><summary>Does it upload anything?</summary><p>No. Your footage and your music never leave your Mac: all the analysis and editing happens on it. BoothSync goes online only to check for a new version, to fetch its analysis models if they are missing, and to read a SoundCloud tracklist when you give it a link.</p></details>
-        <details><summary>Windows or Intel Macs?</summary><p>Not yet: Apple silicon Macs only.</p></details>
-        <details><summary>macOS says it can't check the app.</summary><p>BoothSync isn't signed with Apple yet. The first time you open each version, open System Settings › Privacy &amp; Security and choose Open Anyway. You do that once for every update you install; new versions come out at most once a day.</p></details>
-      </div>
+  <section class="wrap split notes" id="notes" data-notes hidden aria-labelledby="notes-title">
+    <h2 id="notes-title">Release notes</h2>
+    <div>
+      <ul class="rows" id="notes-list"></ul>
+      <details class="more" id="notes-more" hidden><summary id="notes-more-label">More changes</summary><ul class="rows" id="notes-rest"></ul></details>
+      <p class="every"><a href="https://github.com/Aaron-Wickham/boothsync-releases/releases">Every release</a></p>
     </div>
   </section>
 
-  <!-- 8. Download -->
-  <section class="band" id="download-band" aria-labelledby="band-title">
-    <div class="wrap band-row">
-      <div>
-        <h2 id="band-title">Your next set, cut on every drop.</h2>
-        <p class="meta" id="meta-2">For Mac · Apple silicon · macOS 13 or later</p>
+  <!-- 10. Download: the page's last word, with the three things to do -->
+  <section class="light band" id="download-band" aria-labelledby="band-title">
+    <div class="wrap">
+      <div class="band-top">
+        <h2 id="band-title">Download BoothSync</h2>
+        <div class="get">
+          <a class="pill" id="download-2" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest">Download free for Mac</a>
+          <p class="label meta" data-meta><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
+        </div>
       </div>
-      <a class="btn-outline" id="download-2" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest">Download for Mac</a>
+      <ol class="install">
+        <li><h3>Download the disk image</h3><p>Open it when it has finished.</p></li>
+        <li><h3>Drag BoothSync to Applications</h3><p>Then open it from there.</p></li>
+        <li><h3>Choose Open Anyway</h3><p>macOS will say it can't check the app. Open System Settings › Privacy &amp; Security and choose Open Anyway, once for each version.</p></li>
+      </ol>
+      <p class="checksum" id="checksum" hidden><span class="checksum-label">SHA-256</span> <code id="checksum-value" title="Check the download with: shasum -a 256 BoothSync-*.dmg"></code> <button type="button" class="checksum-copy" id="checksum-copy">Copy</button></p>
     </div>
-  </section>
-
-  <section class="wrap notes" id="notes" data-notes hidden aria-labelledby="notes-title">
-    <h2 id="notes-title" class="h-small">Release notes</h2>
-    <ul id="notes-list"></ul>
-    <p><a href="https://github.com/Aaron-Wickham/boothsync-releases/releases">Every release</a></p>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-row">
-    <span>© 2026 BoothSync</span>
-    <span class="grow"></span>
-    <a href="#notes" data-notes hidden>Release notes</a>
-    <a href="licences.html">Licences</a>
-    <a href="https://github.com/Aaron-Wickham/boothsync-releases/issues">Help and feedback</a>
-    <span>Screens shown are the current version, on a real set.</span>
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="brand/wordmark-by-synced-up-white.svg" width="233" height="60" alt="BoothSync by Synced Up">
+      <p>Synced Up Media records DJ sets on multiple cameras and built BoothSync to edit them.</p>
+      <img src="brand/synced-up-media-wordmark-white.svg" width="242" height="76" alt="Synced Up Media">
+    </div>
+    <div class="foot-row">
+      <span>© 2026 Synced Up Media</span>
+      <span class="grow"></span>
+      <a href="#notes" data-notes hidden>Release notes</a>
+      <a href="licences.html">Licences</a>
+      <a href="https://github.com/Aaron-Wickham/boothsync-releases/issues">Help and feedback</a>
+    </div>
   </div>
 </footer>
 </body>

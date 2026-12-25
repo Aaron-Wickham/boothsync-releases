@@ -1,117 +1,89 @@
 {
- "name": "#013",
- "duration": 2024,
+ "name": "Friday Night Set",
+ "duration": 2670,
  "music": [
-  12.143,
-  2014.88
+  124.845,
+  2654.215
  ],
- "bpm": 140,
- "beats": 4672,
+ "bpm": 131,
+ "beats": 5513,
  "drops": [
-  28.13,
-  124.56,
-  275.44,
-  385.14,
-  481.16,
-  580.58,
-  703.98,
-  800.04,
-  813.71,
-  868.56,
-  944,
-  1053.75,
-  1149.82,
-  1336.63,
-  1348.63,
-  1444.62,
-  1485.77,
-  1526.93,
-  1568.07,
-  1609.21,
-  1636.64,
-  1718.93,
-  1814.48,
-  1883.74,
-  1911.16,
-  1966.02
+  155.14,
+  259.75,
+  653.57,
+  1118.92,
+  1595.25,
+  1897.53,
+  2027.59,
+  2429.63
  ],
  "songs": [
   {
-   "start": 13.14,
-   "end": 97.16,
-   "name": "Hot Meal Records – Ollie Lishman - DROP IT DOWN (Extended Mix)"
+   "start": 125.1,
+   "end": 304.16,
+   "name": null
   },
   {
-   "start": 97.16,
-   "end": 248.01,
-   "name": "ZUKE – San Andreas Dub [FREE DOWNLOAD]"
+   "start": 304.16,
+   "end": 565.61,
+   "name": null
   },
   {
-   "start": 248.01,
-   "end": 453.71,
-   "name": "jbsc – BACK2BACK (FREE DL)"
+   "start": 565.61,
+   "end": 769.91,
+   "name": null
   },
   {
-   "start": 453.71,
-   "end": 563.44,
-   "name": "Hutcher – CALABRIA DUB (FREE DL)"
+   "start": 769.91,
+   "end": 963.18,
+   "name": null
   },
   {
-   "start": 563.44,
-   "end": 676.57,
-   "name": "Social Club – Aint No Other Man - Social Club. Remix (Free Download)"
+   "start": 963.18,
+   "end": 1206.88,
+   "name": null
   },
   {
-   "start": 676.57,
-   "end": 806.9,
-   "name": "Southpoint – SHUFFA - Mix & Blend"
+   "start": 1206.88,
+   "end": 1360.77,
+   "name": null
   },
   {
-   "start": 806.9,
-   "end": 937.13,
-   "name": "Britto – Jump Up The Jam [FREE DL]"
+   "start": 1360.77,
+   "end": 1419.39,
+   "name": null
   },
   {
-   "start": 937.13,
-   "end": 1026.28,
-   "name": "909 RACING TEAM – Ron Carroll - Back Together (909 RACING TEAM Edit) (FREE DOWNLOAD)"
+   "start": 1419.39,
+   "end": 1535.71,
+   "name": null
   },
   {
-   "start": 1026.28,
-   "end": 1170.36,
-   "name": "Startup Bro – 5 am in Queens"
+   "start": 1535.71,
+   "end": 1782.13,
+   "name": null
   },
   {
-   "start": 1170.36,
-   "end": 1280.06,
-   "name": "LEPS – KLUBBHEADS - DISCOHOPPING (LEPS’ EDIT) [FREE DL]"
+   "start": 1782.13,
+   "end": 1998.29,
+   "name": null
   },
   {
-   "start": 1280.06,
-   "end": 1485.77,
-   "name": "KOSTER – UPSIDE DOWN [FREE DL]"
+   "start": 1998.29,
+   "end": 2100.85,
+   "name": null
   },
   {
-   "start": 1485.77,
-   "end": 1622.92,
-   "name": "SKEPTIC – Jump Around (Speed Garage Dub)(FREE DL)"
+   "start": 2100.85,
+   "end": 2357.29,
+   "name": null
   },
   {
-   "start": 1622.92,
-   "end": 1801.19,
-   "name": "Club Angel – Lemon"
-  },
-  {
-   "start": 1801.19,
-   "end": 1876.85,
-   "name": "Me & George – Party Left"
-  },
-  {
-   "start": 1876.85,
-   "end": 2015.31,
-   "name": "22 Interns – Billie Eilish - Chihiro (22 Interns Edit) [Free Download]"
+   "start": 2357.29,
+   "end": 2654.45,
+   "name": null
   }
  ],
- "analysis_s": 8,
- "cuts": 706
+ "analysis_s": 286,
+ "cuts": 765
 }
