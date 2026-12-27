@@ -1,14 +1,14 @@
 {
   "product": "BoothSync",
-  "version": "1.0.2",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.2/BoothSync-1.0.2-arm64.dmg",
-  "notes": "Add track files now finds tracks it used to miss, and names any that aren't in your set. Drops are found more accurately when you add your track files. Add them again to update a set. The top bar has more space above and below its buttons. A camera's Details on the Import screen are easier to read.",
-  "size": 418286270,
-  "sha256": "475d55dc2bb399eacc060a053ee2549dea36b0ac258c006313e7ccb2ba4823eb",
+  "version": "1.0.3",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.3/BoothSync-1.0.3-arm64.dmg",
+  "notes": "Progress bars and time left are now based on how long each step really takes, including saving the sound, music analysis and sync. The Jobs list shows how long each job has left, and the total when more than one is running. And 2 more.",
+  "size": 418305653,
+  "sha256": "0fdf4daee7accedfd9042b4694f3626efaa5df160570bdf80ce98ba136480bbe",
   "items": [
-    "Add track files now finds tracks it used to miss, and names any that aren't in your set.",
-    "Drops are found more accurately when you add your track files. Add them again to update a set.",
-    "The top bar has more space above and below its buttons.",
-    "A camera's Details on the Import screen are easier to read."
+    "Progress bars and time left are now based on how long each step really takes, including saving the sound, music analysis and sync.",
+    "The Jobs list shows how long each job has left, and the total when more than one is running.",
+    "When something can't load or save, BoothSync says what it was, right where it happened, with Try again.",
+    "If a screen ever stops working, you get a clear message with Reload and Back to projects."
   ]
 }
