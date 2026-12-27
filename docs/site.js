@@ -358,7 +358,7 @@ function nextStep(key, at, count) {
 }
 
 /**
- * How it works: the page has all seven steps one under the other; here they become a row of step names over
+ * How it works: the page has all eight steps one under the other; here they become a row of step names over
  * one large screen. The screens load together when the section comes near, so a step never opens on a gap.
  */
 function steps() {

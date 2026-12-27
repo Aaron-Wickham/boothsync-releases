@@ -1,14 +1,22 @@
 {
   "product": "BoothSync",
-  "version": "1.0.3",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.3/BoothSync-1.0.3-arm64.dmg",
-  "notes": "Progress bars and time left are now based on how long each step really takes, including saving the sound, music analysis and sync. The Jobs list shows how long each job has left, and the total when more than one is running. And 2 more.",
-  "size": 418305653,
-  "sha256": "0fdf4daee7accedfd9042b4694f3626efaa5df160570bdf80ce98ba136480bbe",
+  "version": "1.0.14",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.14/BoothSync-1.0.14-arm64.dmg",
+  "notes": "New Color step: grade the whole set, one camera, a section or a single cut, with color wheels, curves, scopes and areas. Use your own LUTs, save a grade as a preset, and use it in any project. And 10 more.",
+  "size": 418592577,
+  "sha256": "0f72be0e90e96c73720660b35462f39e267b54d4b4557b68eb4811cebb77a59b",
   "items": [
-    "Progress bars and time left are now based on how long each step really takes, including saving the sound, music analysis and sync.",
-    "The Jobs list shows how long each job has left, and the total when more than one is running.",
-    "When something can't load or save, BoothSync says what it was, right where it happened, with Try again.",
-    "If a screen ever stops working, you get a clear message with Reload and Back to projects."
+    "New Color step: grade the whole set, one camera, a section or a single cut, with color wheels, curves, scopes and areas.",
+    "Use your own LUTs, save a grade as a preset, and use it in any project.",
+    "Footage plays as soon as it's imported. You can go on to Sync, Drops and Cuts while the previews are still being made.",
+    "Projects open much faster, and the music row shows almost at once, at any zoom.",
+    "On Cuts, each camera's row shows where your video uses that camera. Press Use on a cut to switch to it.",
+    "Log footage from Nikon, Fujifilm, Blackmagic, Leica, Samsung, ARRI and RED cameras, newer iPhones and older Canons can be turned into normal color.",
+    "You can add MXF files from Sony and Canon cameras, and AV1 video on Macs that can play it.",
+    "HDR and wide-color footage now looks the same in the app as in your saved video.",
+    "Match color gets cameras closer to each other. Projects that already use it keep their look until you turn it on again, but a set with a camera that has no preview can look a little different.",
+    "Save your video as ProRes. HEVC videos are now 10-bit, so dark walls and fades look smoother.",
+    "Your grade goes with you to Premiere, Resolve and Final Cut, as color files or as clips with the color already done.",
+    "BoothSync checks there is room on the disk before a save, and finds cut-off videos when you add them."
   ]
 }

@@ -141,9 +141,9 @@
     <p class="caption" id="set-caption">Each red line is a drop. BoothSync found them from the music alone, in under 5 minutes on an Apple silicon Mac, then made 769 cuts.</p>
   </section>
 
-  <!-- 5. How it works: a list of seven steps; site.js turns it into a row of step names over one large screen -->
+  <!-- 5. How it works: a list of eight steps; site.js turns it into a row of step names over one large screen -->
   <section class="wrap how" id="how" aria-labelledby="how-title">
-    <h2 id="how-title">Seven steps from camera files to finished video</h2>
+    <h2 id="how-title">Eight steps from camera files to finished video</h2>
     <div class="tabs" id="step-tabs" role="tablist" aria-labelledby="how-title" hidden></div>
     <ol class="steps" id="steps">
       <li class="step" id="step-import">
@@ -193,6 +193,16 @@
           <picture>
             <source type="image/webp" srcset="shots/motion-1440.webp 1440w, shots/motion.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
             <img src="shots/motion.jpg" srcset="shots/motion-1440.jpg 1440w, shots/motion.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Motion step: presets such as Still and Subtle beside the picture." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </li>
+      <li class="step" id="step-color">
+        <h3>Color</h3>
+        <p class="step-line">Match your cameras, then grade the whole set, one camera or a single cut. Bring your own LUTs.</p>
+        <figure class="window shot">
+          <picture>
+            <source type="image/webp" srcset="shots/color-1440.webp 1440w, shots/color.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/color.jpg" srcset="shots/color-1440.jpg 1440w, shots/color.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Color step: scopes beside the picture, all three cameras, and looks, light, wheels and curves on the right." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -280,7 +290,7 @@
     <h2 id="also-title">More in version 1.0</h2>
     <dl class="rows">
       <div><dt>Room sound</dt><dd>Add a separate recorder, such as a Zoom H5, and mix the crowd in.</dd></div>
-      <div><dt>Other editors</dt><dd>Export the cut to Premiere, or as a file for Resolve and Final Cut.</dd></div>
+      <div><dt>Other editors</dt><dd>Export the cut to Premiere, or as a file for Resolve and Final Cut. Your color goes with it.</dd></div>
       <div><dt>Private</dt><dd>Your footage and your music never leave your Mac. Your original files are never changed.</dd></div>
     </dl>
   </section>
@@ -300,8 +310,8 @@
     <h2 id="faq-title">Questions</h2>
     <div class="rows">
       <details><summary>macOS says it can't check the app</summary><p>BoothSync isn't signed with Apple yet. Open System Settings › Privacy &amp; Security and choose Open Anyway. You do this once for every update you install.</p></details>
-      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download what it needs to analyse music, and to read a SoundCloud tracklist if you give it a link.</p></details>
-      <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3.</p></details>
+      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link.</p></details>
+      <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3. Log footage from Sony, Canon, Nikon, Panasonic, Fujifilm, Blackmagic and other cameras can be turned into normal color too, but those haven't been checked on real clips yet.</p></details>
       <details><summary>Do I need the mixer recording?</summary><p>Yes. Every camera is lined up with it, and it is the sound of the finished video.</p></details>
       <details><summary>Can I keep editing somewhere else?</summary><p>Yes. The Premiere export is tested in Premiere. The file for Resolve and Final Cut hasn't been tested inside those apps yet.</p></details>
       <details><summary>Is there a Windows or Intel version?</summary><p>No. BoothSync runs on Apple silicon Macs only.</p></details>

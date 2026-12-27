@@ -6,7 +6,7 @@
       "file": "cuts.jpg",
       "width": 2880,
       "height": 1800,
-      "alt": "The Cuts step: the program monitor on a drop, the song map, the cut on the beat and both cameras' footage on one timeline.",
+      "alt": "The Cuts step: the program monitor on a drop, the song map, the cut on the beat and where each camera is used on one timeline.",
       "variants": [
         {
           "file": "cuts.webp",
@@ -98,11 +98,35 @@
       ]
     },
     {
+      "name": "color",
+      "file": "color.jpg",
+      "width": 2880,
+      "height": 1800,
+      "alt": "The Color step: the picture with its scopes, and light, color wheels and curves for the set, a camera, a section or one cut.",
+      "variants": [
+        {
+          "file": "color.webp",
+          "width": 2880,
+          "type": "webp"
+        },
+        {
+          "file": "color-1440.jpg",
+          "width": 1440,
+          "type": "jpeg"
+        },
+        {
+          "file": "color-1440.webp",
+          "width": 1440,
+          "type": "webp"
+        }
+      ]
+    },
+    {
       "name": "export",
       "file": "export.jpg",
       "width": 2880,
       "height": 1800,
-      "alt": "The Export step: the set's start and end, sound, colour and YouTube chapters, with the export buttons under them.",
+      "alt": "The Export step: the set's start and end, sound, color and YouTube chapters, with the export buttons under them.",
       "variants": [
         {
           "file": "export.webp",
