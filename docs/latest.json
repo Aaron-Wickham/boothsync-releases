@@ -1,13 +1,14 @@
 {
   "product": "BoothSync",
-  "version": "1.0.1",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.1/BoothSync-1.0.1-arm64.dmg",
-  "notes": "The update prompt's summary no longer stops mid-word. The BoothSync website has a new design, new pictures of the app and a working drop video. The undo shortcut's description in the shortcuts list now says what it covers.",
-  "size": 418239547,
-  "sha256": "470eb10b76bc4931d2f67eab0e7333dd2a06c94b7b1b8823dc73a4888db4ea4b",
+  "version": "1.0.2",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.2/BoothSync-1.0.2-arm64.dmg",
+  "notes": "Add track files now finds tracks it used to miss, and names any that aren't in your set. Drops are found more accurately when you add your track files. Add them again to update a set. The top bar has more space above and below its buttons. A camera's Details on the Import screen are easier to read.",
+  "size": 418286270,
+  "sha256": "475d55dc2bb399eacc060a053ee2549dea36b0ac258c006313e7ccb2ba4823eb",
   "items": [
-    "The update prompt's summary no longer stops mid-word.",
-    "The BoothSync website has a new design, new pictures of the app and a working drop video.",
-    "The undo shortcut's description in the shortcuts list now says what it covers."
+    "Add track files now finds tracks it used to miss, and names any that aren't in your set.",
+    "Drops are found more accurately when you add your track files. Add them again to update a set.",
+    "The top bar has more space above and below its buttons.",
+    "A camera's Details on the Import screen are easier to read."
   ]
 }
