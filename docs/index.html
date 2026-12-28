@@ -306,7 +306,7 @@
       <li>A Mac with Apple silicon (M1 or newer), on macOS 13 or later</li>
       <li>The recording from your mixer, for the whole set</li>
       <li>The files from two cameras or more, ideally one folder per camera</li>
-      <li>An internet connection for your first set, to download one 84 MB file</li>
+      <li>An internet connection the first time you open it, to download its engine (about 335 MB), and for your first set (84 MB)</li>
     </ul>
   </section>
 
@@ -314,7 +314,7 @@
     <h2 id="faq-title">Questions</h2>
     <div class="rows">
       <details><summary>macOS says it can't check the app</summary><p>BoothSync isn't signed with Apple yet. Open System Settings › Privacy &amp; Security and choose Open Anyway. You do this once for every update you install.</p></details>
-      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link.</p></details>
+      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download its engine and what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link.</p></details>
       <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3. Log footage from Sony, Canon, Nikon, Panasonic, Fujifilm, Blackmagic and other cameras can be turned into normal color too, but those haven't been checked on real clips yet.</p></details>
       <details><summary>Do I need the mixer recording?</summary><p>Yes. Every camera is lined up with it, and it is the sound of the finished video.</p></details>
       <details><summary>Can I keep editing somewhere else?</summary><p>Yes. The Premiere export is tested in Premiere. The file for Resolve and Final Cut hasn't been tested inside those apps yet.</p></details>
@@ -343,7 +343,7 @@
       </div>
       <ol class="install">
         <li><h3>Download the disk image</h3><p>Open it when it has finished.</p></li>
-        <li><h3>Drag BoothSync to Applications</h3><p>Then open it from there.</p></li>
+        <li><h3>Drag BoothSync to Applications</h3><p>Then open it from there. The first time, it downloads its engine.</p></li>
         <li><h3>Choose Open Anyway</h3><p>macOS will say it can't check the app. Open System Settings › Privacy &amp; Security and choose Open Anyway, once for each version.</p></li>
       </ol>
       <p class="checksum" id="checksum" hidden><span class="checksum-label">SHA-256</span> <code id="checksum-value" title="Check the download with: shasum -a 256 BoothSync-*.dmg"></code> <button type="button" class="checksum-copy" id="checksum-copy">Copy</button></p>
