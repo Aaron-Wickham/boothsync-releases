@@ -1,16 +1,11 @@
 {
   "product": "BoothSync",
-  "version": "1.0.27",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.27/BoothSync-1.0.27-arm64.dmg",
-  "notes": "Save in HDR. In All settings, pick HEVC or ProRes and turn on HDR: stage lights filmed in log or HDR come out brighter on an HDR screen. The preview shows the normal picture. And 5 more.",
-  "size": 119405716,
-  "sha256": "c80e986d47755930c91fa89204a3f1e5ca82e3d6deafa5e02c38c06a5b1011f8",
+  "version": "1.0.29",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.29/BoothSync-1.0.29-arm64.dmg",
+  "notes": "Small fixes and improvements behind the scenes.",
+  "size": 119405427,
+  "sha256": "eb982223203ec99030fdd089952bf14a98a3aa58ee7561215456a8e37fb9d8cb",
   "items": [
-    "Save in HDR. In All settings, pick HEVC or ProRes and turn on HDR: stage lights filmed in log or HDR come out brighter on an HDR screen. The preview shows the normal picture.",
-    "Color areas can follow the DJ. In Color › Areas, turn on Follow the DJ and the oval or rectangle moves with them, on every camera.",
-    "Updates are smaller. BoothSync downloads its engine once (about 335 MB) the first time you open this version. After that, most updates are about 120 MB instead of 420.",
-    "Undo covers adding and removing cameras, files and room sound on Import. Removing one no longer asks first: it says what it removed, with Undo beside it.",
-    "Following the DJ holds on through deep bends and fast moves that used to lose them, and finds them sooner when they walk in. A vertical clip that follows the DJ may say it changed since you saved it.",
-    "AV1 videos open on M1 and M2 Macs."
+    "Small fixes and improvements behind the scenes."
   ]
 }
