@@ -2,21 +2,18 @@
   "product": "BoothSync",
   "version": "1.0.24",
   "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.24/BoothSync-1.0.24-arm64.dmg",
-  "notes": "Save your full set as 9:16, 4:5 or 1:1. The cuts and timing stay the same, and each camera is framed for the new shape, following the DJ if you want. Check framing shows what will be seen from each camera in every song before you export. Drag to move it. And 10 more.",
+  "notes": "Presets for where your video is going: YouTube in 4K, 1440p and 1080p, Facebook, X, Vimeo, ProRes, or a small copy for a client. Clips have Shorts, Reels and TikTok. And 8 more.",
   "size": 419029402,
   "sha256": "41c7f264ebc7825b46138705a49b4153f5d1c5210e6acf4599bffcd6c640d880",
   "items": [
-    "Save your full set as 9:16, 4:5 or 1:1. The cuts and timing stay the same, and each camera is framed for the new shape, following the DJ if you want.",
-    "Check framing shows what will be seen from each camera in every song before you export. Drag to move it.",
-    "Fit keeps the whole picture, with black around it, if you don't want the sides cut off.",
-    "Clips can be saved 4:5 and 1:1 too.",
-    "If a camera's drive comes unplugged while a video is being saved, the save now stops and says which file is missing. Before, the picture could freeze and the video still said it was done.",
-    "Add to queue: line up as many videos as you like, from any project, and BoothSync saves them one after another.",
-    "The list in Jobs shows each video's preset, progress and time left. Drag to reorder, cancel, try again or show in Finder.",
-    "Keep editing while videos wait. Each one is saved as your set was when you added it.",
-    "Quit any time: what was left is still there when you open BoothSync again, waiting for Continue.",
+    "Presets for where your video is going: YouTube in 4K, 1440p and 1080p, Facebook, X, Vimeo, ProRes, or a small copy for a client. Clips have Shorts, Reels and TikTok.",
+    "All settings shows every export setting beside a real frame of your video: format, size, frame rate, bitrate or file size, sound and more. Save your own presets, and test 10 seconds before you save the whole set.",
+    "Add a watermark to your videos and clips. Drag it on the picture, drag a corner to size it, or type its size, place and opacity.",
+    "Add to queue: line up videos from any project and keep editing while BoothSync saves them one after another. If you quit, the rest are still there next time, waiting for Continue.",
+    "Save your full set as 9:16, 4:5 or 1:1. The cuts stay the same, and each camera can follow the DJ. Clips can be 4:5 and 1:1 too.",
+    "Check framing shows what will be seen from each camera in every song before you save. Fit keeps the whole picture, with black around it.",
+    "Saved videos keep an even quality from start to finish, and come out closer to the size BoothSync says. If one comes out bigger than planned, BoothSync tells you.",
     "Your Mac stays awake while videos are being saved.",
-    "Add a watermark to your saved videos and clips. Drag it on the picture, drag a corner to size it, or type its size, place and opacity.",
-    "Undo works inside All settings."
+    "If a camera's drive came unplugged while a video was being saved, the picture could freeze and the video still said it was done. The save now stops and says which file is missing."
   ]
 }
