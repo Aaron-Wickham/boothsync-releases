@@ -1,19 +1,21 @@
 {
   "product": "BoothSync",
-  "version": "1.0.24",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.24/BoothSync-1.0.24-arm64.dmg",
-  "notes": "Presets for where your video is going: YouTube in 4K, 1440p and 1080p, Facebook, X, Vimeo, ProRes, or a small copy for a client. Clips have Shorts, Reels and TikTok. And 8 more.",
-  "size": 419029402,
-  "sha256": "41c7f264ebc7825b46138705a49b4153f5d1c5210e6acf4599bffcd6c640d880",
+  "version": "1.0.26",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.26/BoothSync-1.0.26-arm64.dmg",
+  "notes": "Saving a graded 4K video takes about half the time. A 43-minute set now takes about 20 minutes on an M5 Mac. The color is now drawn by your Mac's graphics chip, and the sound is made at the same time as the picture. And 10 more.",
+  "size": 418927966,
+  "sha256": "d4f4f572f208c313a7594e7a8fd5c5bcb1553cbdf9de2e80f1bd3b07655c8af8",
   "items": [
-    "Presets for where your video is going: YouTube in 4K, 1440p and 1080p, Facebook, X, Vimeo, ProRes, or a small copy for a client. Clips have Shorts, Reels and TikTok.",
-    "All settings shows every export setting beside a real frame of your video: format, size, frame rate, bitrate or file size, sound and more. Save your own presets, and test 10 seconds before you save the whole set.",
-    "Add a watermark to your videos and clips. Drag it on the picture, drag a corner to size it, or type its size, place and opacity.",
-    "Add to queue: line up videos from any project and keep editing while BoothSync saves them one after another. If you quit, the rest are still there next time, waiting for Continue.",
-    "Save your full set as 9:16, 4:5 or 1:1. The cuts stay the same, and each camera can follow the DJ. Clips can be 4:5 and 1:1 too.",
-    "Check framing shows what will be seen from each camera in every song before you save. Fit keeps the whole picture, with black around it.",
-    "Saved videos keep an even quality from start to finish, and come out closer to the size BoothSync says. If one comes out bigger than planned, BoothSync tells you.",
-    "Your Mac stays awake while videos are being saved.",
-    "If a camera's drive came unplugged while a video was being saved, the picture could freeze and the video still said it was done. The save now stops and says which file is missing."
+    "Saving a graded 4K video takes about half the time. A 43-minute set now takes about 20 minutes on an M5 Mac. The color is now drawn by your Mac's graphics chip, and the sound is made at the same time as the picture.",
+    "The crowd sound is made once and kept, so saving the same set again starts sooner.",
+    "Cancel works right away, also while BoothSync is getting a save ready.",
+    "Undo covers more of Export: the file's name and folder, a clip's video settings, and the framing you set in Check framing.",
+    "What's New shows every change. The last update's list left some out: presets for YouTube, Facebook, X and Vimeo, All settings, your own presets, and Test 10 seconds.",
+    "Quitting while a video was being saved could mark it as failed. It now waits in the queue for Continue.",
+    "A file that appeared in the folder with the same name during a save was replaced without asking. The new video now gets its own name.",
+    "If another app is using your Mac's video encoder, BoothSync waits a moment and tries again before it gives up.",
+    "BoothSync checks for enough free space for the sound too, and says so when the disk is full.",
+    "Two quick changes in the export settings could undo each other. Both are now kept.",
+    "Pressing Esc while typing a number, naming a preset or dragging a watermark closed the whole window. It now only cancels what you were doing."
   ]
 }
