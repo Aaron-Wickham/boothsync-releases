@@ -1,14 +1,13 @@
 {
   "product": "BoothSync",
-  "version": "1.0.30",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.30/BoothSync-1.0.30-arm64.dmg",
-  "notes": "The panel that opens when you pick a song, section, drop or cut has a Close button, and Esc closes a picked song's panel again. A long song name no longer pushes the panel's ⋯ button onto a second line. And 2 more.",
-  "size": 119406855,
-  "sha256": "85118b58ee031323e86ad45e7e533798cdbdc79aa4af0a56e87cd6f464b7c5f4",
+  "version": "1.0.31",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.31/BoothSync-1.0.31-arm64.dmg",
+  "notes": "Deleting a song keeps the name of the song that stays. The deleted song's name could take its place. And 2 more.",
+  "size": 119407165,
+  "sha256": "3707e30f143afcc4a12b9ddef998647c87e31e19803731869b88e3b8d5548804",
   "items": [
-    "The panel that opens when you pick a song, section, drop or cut has a Close button, and Esc closes a picked song's panel again.",
-    "A long song name no longer pushes the panel's ⋯ button onto a second line.",
-    "On Export and Color, the Rename / Split here / Delete song bar no longer covers the timeline. The same actions are in the song's panel.",
-    "Color shows its name in the list of steps on Projects."
+    "Deleting a song keeps the name of the song that stays. The deleted song's name could take its place.",
+    "The Rename / Split here / Delete song bar stays on the timeline. Near either end it covered the row names or ran off the edge. So does the readout while you drag a drop, a section or a song's start.",
+    "Video settings on Clips shows a picture when your first clip needs a re-cut. If nothing can be drawn until a re-cut, it says so."
   ]
 }
