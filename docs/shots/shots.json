@@ -223,7 +223,7 @@
       "poster": "drop.jpg",
       "width": 1440,
       "height": 900,
-      "start": 648.57,
+      "start": 350.87,
       "alt": "The app playing through a drop: the program monitor cuts between cameras on the beat and the zoom releases on the drop."
     },
     {
@@ -257,7 +257,7 @@
       "height": 1080,
       "label": "GOPRO 1",
       "role": "Wide",
-      "t": 648.57,
+      "t": 350.87,
       "alt": "Camera 1 at the same moment of the set: a wide view of the DJ and the booth.",
       "variants": [
         {
@@ -284,7 +284,7 @@
       "height": 1080,
       "label": "GOPRO 2",
       "role": "Booth side",
-      "t": 648.57,
+      "t": 350.87,
       "alt": "Camera 2 at the same moment of the set: from the side of the booth.",
       "variants": [
         {
@@ -311,7 +311,7 @@
       "height": 1080,
       "label": "POCKET 3",
       "role": "DJ face",
-      "t": 648.57,
+      "t": 350.87,
       "alt": "Camera 3 at the same moment of the set: facing the DJ.",
       "variants": [
         {
@@ -337,9 +337,9 @@
       "poster": "result.jpg",
       "width": 720,
       "height": 1280,
-      "start": 143.14,
+      "start": 2422.31,
       "length": 30,
-      "drop": 12,
+      "drop": 7.32,
       "alt": "A finished vertical clip: the DJ through a drop, cut between the cameras on the beat, with the mixer's sound."
     }
   ]
