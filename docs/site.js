@@ -69,10 +69,42 @@ function usable(feed) {
   return !!feed && typeof feed.version === "string" && typeof feed.url === "string" && /^https:\/\//.test(feed.url);
 }
 
+/**
+ * What the visitor is on: "mac", "intel" (a Mac with an Intel chip) or "other". Only Chrome and its relatives say
+ * which chip a Mac has (`arch`), so an Intel Mac in Safari or Firefox reads "mac". An iPad calls itself a Mac,
+ * but has a touch screen (`touch`: how many fingers).
+ */
+function deviceKind({ ua = "", touch = 0, arch = "" }) {
+  if (!/Macintosh/.test(ua) || touch > 1) return "other";
+  return arch === "x86" ? "intel" : "mac";
+}
+
+/** What the page says under the download buttons on a device that can't run BoothSync; "" on one that can. */
+const deviceNote = (kind) => ({
+  intel: "This looks like an Intel Mac. BoothSync needs Apple silicon (M1 or newer).",
+  other: "BoothSync is a Mac app. Open this page on your Mac to download it.",
+})[kind] || "";
+
+async function thisDevice() {
+  const nav = navigator;
+  let arch = "";
+  try {
+    if (nav.userAgentData) arch = (await nav.userAgentData.getHighEntropyValues(["architecture"])).architecture;
+  } catch {
+    /* it won't say: treated as a Mac that can run it */
+  }
+  return deviceKind({ ua: nav.userAgent, touch: nav.maxTouchPoints, arch });
+}
+
 /** How many of the release's changes show before "more changes" is opened. */
 const NOTES_SHOWN = 4;
 
 async function show() {
+  const device = await thisDevice();
+  for (const el of document.querySelectorAll("[data-device]")) {
+    el.textContent = deviceNote(device);
+    el.hidden = !el.textContent;
+  }
   let feed = null;
   try {
     const res = await fetch("latest.json", { cache: "no-cache" });
@@ -81,10 +113,8 @@ async function show() {
     /* no feed: the buttons keep their link to the latest release's page */
   }
   if (!usable(feed)) return;
-  const button = document.getElementById("download");
-  button.href = downloadUrl(feed.url);
-  const second = document.getElementById("download-2");
-  if (second) second.href = downloadUrl(feed.url);
+  // a phone or a PC keeps the link to the release's page: a tap there shouldn't fetch a 120 MB Mac disk image
+  if (device !== "other") for (const id of ["download", "download-2"]) document.getElementById(id).href = downloadUrl(feed.url);
   showMeta(feed);
   showChecksum(feed);
   const items = noteItems(feed);
@@ -180,6 +210,9 @@ function sweepOnce(box) {
   seen.observe(box);
 }
 
+/** A phone or tablet, or a visitor who asked to save data: no video starts by itself, so none is downloaded unasked. */
+const savesData = () => !!((navigator.connection && navigator.connection.saveData) || (window.matchMedia && window.matchMedia("(hover: none) and (pointer: coarse), (max-width: 640px)").matches));
+
 const reducedMotion = () => !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
 /** The facts beside the strip: the set's name, length, songs, drops and tempo. */
@@ -204,7 +237,7 @@ async function showSet() {
     const res = await fetch("shots/set.json", { cache: "no-cache" });
     if (res.ok) drawSet(await res.json());
   } catch {
-    /* the strip stays empty: the facts above it still read right */
+    /* the strip stays as the page drew it: the facts above it still read right */
   }
 }
 
@@ -257,6 +290,7 @@ function player({ videoId, controlsId, toggleId, soundId, waits = false }) {
   };
   video.controls = false;
   controls.hidden = false;
+  sound.removeAttribute("aria-pressed"); // its words change instead: both together read "Sound off, pressed" with the sound on
   const label = () => {
     toggle.textContent = video.paused ? "Play" : "Pause";
   };
@@ -280,7 +314,6 @@ function player({ videoId, controlsId, toggleId, soundId, waits = false }) {
   if (waits) video.addEventListener("click", press);
   sound.addEventListener("click", () => {
     video.muted = !video.muted;
-    sound.setAttribute("aria-pressed", String(!video.muted));
     sound.textContent = video.muted ? "Sound on" : "Sound off";
   });
   me.sound = sound;
@@ -299,7 +332,7 @@ function player({ videoId, controlsId, toggleId, soundId, waits = false }) {
 }
 
 function watch() {
-  const drop = player({ videoId: "drop-video", controlsId: "video-controls", toggleId: "playpause", soundId: "sound" });
+  const drop = player({ videoId: "drop-video", controlsId: "video-controls", toggleId: "playpause", soundId: "sound", waits: savesData() });
   player({ videoId: "result-video", controlsId: "result-controls", toggleId: "result-playpause", soundId: "result-sound", waits: true });
   // "Watch a drop with sound": to the video, from its start, playing with its sound on
   const link = document.getElementById("watch");
@@ -359,7 +392,8 @@ function nextStep(key, at, count) {
 
 /**
  * How it works: the page has all eight steps one under the other; here they become a row of step names over
- * one large screen. The screens load together when the section comes near, so a step never opens on a gap.
+ * one large screen. When the section comes near, the step on screen and the next one load; the others load when they
+ * are about to be picked (the pointer or the keyboard is on their name).
  */
 function steps() {
   const list = document.getElementById("steps");
@@ -374,7 +408,12 @@ function steps() {
     panel.setAttribute("aria-labelledby", tab.id);
     return tab;
   });
+  let near = false;
+  const load = (at) => {
+    for (const panel of near ? panels.slice(at, at + 2) : []) for (const img of panel.querySelectorAll("img")) img.loading = "eager";
+  };
   const pick = (at) => {
+    load(at);
     tabs.forEach((tab, i) => {
       tab.setAttribute("aria-selected", String(i === at));
       tab.tabIndex = i === at ? 0 : -1;
@@ -383,6 +422,7 @@ function steps() {
   };
   tabs.forEach((tab, i) => {
     tab.addEventListener("click", () => pick(i));
+    for (const about of ["pointerenter", "focus"]) tab.addEventListener(about, () => load(i));
     tab.addEventListener("keydown", (e) => {
       const to = nextStep(e.key, i, tabs.length);
       if (to < 0) return;
@@ -396,17 +436,20 @@ function steps() {
   row.replaceChildren(...tabs);
   row.hidden = false;
   pick(0);
-  const load = () => list.querySelectorAll("img").forEach((img) => (img.loading = "eager"));
-  if (!("IntersectionObserver" in window)) return load();
-  const near = new IntersectionObserver((entries) => {
+  const start = () => {
+    near = true;
+    load(tabs.findIndex((tab) => tab.getAttribute("aria-selected") === "true"));
+  };
+  if (!("IntersectionObserver" in window)) return start();
+  const seen = new IntersectionObserver((entries) => {
     if (!entries.some((e) => e.isIntersecting)) return;
-    near.disconnect();
-    load();
+    seen.disconnect();
+    start();
   }, { rootMargin: "600px" });
-  near.observe(list);
+  seen.observe(list);
 }
 
-if (typeof module !== "undefined") module.exports = { camTag, checksumOf, clock, downloadUrl, formatSize, metaLine, nextStep, noteItems, setCaption, setClock, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
+if (typeof module !== "undefined") module.exports = { camTag, checksumOf, clock, deviceKind, deviceNote, downloadUrl, formatSize, metaLine, nextStep, noteItems, setCaption, setClock, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
 else {
   show();
   showSet();

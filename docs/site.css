@@ -1,6 +1,6 @@
-/* BoothSync's website, in Synced Up Media's brand (Brand Kit V1): black, white and two greys, Geist for words,
-   Geist Mono in wide capitals for camera details, 16px cards, 11px tiles, pill buttons. The footage is the colour.
-   The one red is REC red (--rec), for the REC tag and for drops. No other colour goes in this file, only these
+/* BoothSync's website, in Synced Up Media's brand (Brand Kit V1): black, white and two grays, Geist for words,
+   Geist Mono in wide capitals for camera details, 16px cards, 11px tiles, pill buttons. The footage is the color.
+   The one red is REC red (--rec), for the REC tag and for drops. No other color goes in this file, only these
    and see-through black or white (desktop/test/release-site.test.js checks). Nothing loads from anywhere else:
    fonts/ are the app's own, shots/ come from the real app (desktop/scripts/capture-site.js), brand/ holds the
    logos as the brand kits ship them. */
@@ -84,14 +84,22 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .nav { display: flex; gap: 28px; margin-left: auto; }
 .nav a { color: var(--text-muted); text-decoration: none; font-size: 15px; }
 .nav a:hover { color: var(--text); }
-@media (max-width: 860px) { .nav { display: none; } .top-dl { margin-left: auto; } }
+/* on a phone the section links are a second, short row under the logo and the button */
+@media (max-width: 860px) {
+  html { scroll-padding-top: 120px; }
+  .top-row { flex-wrap: wrap; height: auto; gap: 0; padding-top: 10px; }
+  .top-dl { margin-left: auto; }
+  .nav { order: 1; width: 100%; margin: 0; justify-content: space-between; gap: 12px; }
+  .nav a { padding: 10px 0; font-size: 14px; }
+}
+@media (min-width: 480px) and (max-width: 860px) { .nav { justify-content: flex-start; gap: 28px; } }
 
 /* pill buttons: filled for the way forward, a quiet fill for controls, an outline for the second choice */
 .pill, .btn-quiet, .video-btn { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 28px; font-family: var(--font); text-decoration: none; white-space: nowrap; cursor: pointer; }
 .pill { height: 56px; padding: 0 28px; background: var(--text); color: var(--bg); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
 .pill:hover { background: var(--line); }
 .light .pill:hover { background: var(--mid); }
-.pill-line { background: transparent; color: var(--text); font-weight: 500; box-shadow: inset 0 0 0 1px var(--mid); }
+.pill-line { background: transparent; color: var(--text); font-weight: 500; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.4); }
 .pill-line:hover { background: var(--fill); }
 .btn-quiet, .video-btn { height: 38px; padding: 0 16px; background: var(--fill); color: var(--text); font-weight: 500; font-size: 14px; }
 .btn-quiet { background: var(--white); color: var(--black); }
@@ -107,6 +115,7 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .get { display: flex; flex-direction: column; gap: 14px; flex: none; }
 .meta { font-size: 12px; letter-spacing: 0.04em; }
+.get-note { max-width: 24em; font-size: 16px; line-height: 1.4; text-wrap: pretty; }
 @media (max-width: 1080px) { .hero-row { flex-direction: column; } .get { flex: initial; } }
 .stage { margin-top: clamp(28px, 3vw, 44px); }
 /* the REC camera tag, as the brand draws it: white, black mono capitals, a dot. Here the dot is red: it is the set's recording */
@@ -137,8 +146,8 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 @media (max-width: 640px) {
   .grid { margin-top: 32px; }
   .tile { padding: 10px 12px; gap: 6px; }
-  .tile .label, .cam .tag { font-size: 9px; letter-spacing: 0.04em; }
-  .cam .tag { left: 6px; top: 6px; height: 18px; padding: 0 7px; }
+  .tile .label, .cam .tag { font-size: 11px; letter-spacing: 0; }
+  .cam .tag { left: 5px; top: 5px; height: 20px; padding: 0 7px; }
   .tile-line { font-size: clamp(13px, 3.9vw, 22px); letter-spacing: -0.02em; }
 }
 
@@ -158,12 +167,13 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .strip svg { display: block; width: 100%; height: 100%; }
 .strip .song-a { fill: rgb(255 255 255 / 0.05); }
 .strip .song-b { fill: rgb(255 255 255 / 0.14); }
+.strip .drop { fill: var(--rec); }
 .strip-drop, .strip-head { position: absolute; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: var(--rec); }
 .strip-head { width: 2px; margin-left: -1px; background: var(--text); opacity: 0; }
-.waiting .strip-drop { background: var(--mid); }
+.waiting .strip-drop { background: rgb(255 255 255 / 0.45); }
 .sweep .strip-drop { animation: drop-on 500ms calc(var(--at) * 3200ms) ease-out backwards; }
 .sweep .strip-head { animation: sweep 3200ms linear; }
-@keyframes drop-on { from { background: var(--mid); } 20% { background: var(--white); } to { background: var(--rec); } }
+@keyframes drop-on { from { background: rgb(255 255 255 / 0.45); } 20% { background: var(--white); } to { background: var(--rec); } }
 @keyframes sweep { from { left: 0; opacity: 1; } 96% { opacity: 1; } to { left: 100%; opacity: 0; } }
 .strip-scale { position: relative; height: 20px; margin-top: 12px; font-size: 12px; color: var(--text-faint); font-variant-numeric: tabular-nums; }
 .strip-scale span { position: absolute; top: 0; transform: translateX(-50%); }
@@ -196,7 +206,7 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .rhythm { display: block; width: 100%; height: 56px; border-radius: var(--radius-tile); }
 .rhythm .cam-0 { fill: var(--black); }
 .rhythm .cam-1 { fill: var(--mid); }
-.rhythm .cam-2 { fill: var(--line); }
+.rhythm .cam-2 { fill: rgb(17 17 17 / 0.46); }
 .rhythm .drop { fill: var(--rec); }
 .looks .caption { margin-top: 20px; }
 @media (max-width: 760px) {
@@ -274,7 +284,7 @@ details p { margin-top: 10px; color: var(--text-muted); max-width: 36em; text-wr
 .foot a { color: var(--text-muted); text-decoration: none; }
 .foot a:hover { color: var(--text); text-decoration: underline; }
 
-/* the licences page (licences.html, written by desktop/scripts/write-licences.js) */
+/* the licenses page (licences.html, written by desktop/scripts/write-licences.js) */
 .licences { padding-top: 56px; padding-bottom: 96px; max-width: 880px; }
 .licences h1 { font-size: clamp(32px, 4.2vw, 44px); }
 .licences h2 { font-size: 22px; letter-spacing: -0.01em; margin: 56px 0 14px; }

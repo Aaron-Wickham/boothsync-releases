@@ -46,7 +46,17 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" itemscope itemtype="https://schema.org/SoftwareApplication">
+  <!-- what search engines read about the app (microdata: the page has no inline scripts) -->
+  <meta itemprop="name" content="BoothSync">
+  <meta itemprop="description" content="BoothSync lines up your cameras with the mixer recording, finds the drops and cuts the video on the beat. It also makes a vertical clip for every drop. Free for Mac.">
+  <meta itemprop="applicationCategory" content="MultimediaApplication">
+  <meta itemprop="operatingSystem" content="macOS 13 or later, Apple silicon">
+  <link itemprop="url" href="https://aaron-wickham.github.io/boothsync-releases/">
+  <link itemprop="image" href="https://aaron-wickham.github.io/boothsync-releases/og.jpg">
+  <div itemprop="offers" itemscope itemtype="https://schema.org/Offer" hidden><meta itemprop="price" content="0"><meta itemprop="priceCurrency" content="USD"></div>
+  <div itemprop="publisher" itemscope itemtype="https://schema.org/Organization" hidden><meta itemprop="name" content="Synced Up Media"></div>
+
   <!-- 1. What it is, and the app playing through a real drop (retaken each release) -->
   <section class="wrap hero">
     <h1>Multicam DJ sets,<br>cut on the beat</h1>
@@ -58,6 +68,7 @@
           <a class="pill pill-line" id="watch" href="#stage">Watch a drop with sound</a>
         </div>
         <p class="label meta" id="meta"><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
+        <p class="get-note" data-device hidden></p>
       </div>
     </div>
     <figure class="stage" id="stage">
@@ -136,7 +147,7 @@
   <section class="wrap set" aria-labelledby="set-title">
     <h2 id="set-title">Drops found from the music</h2>
     <p class="label set-facts" id="set-facts"><span>Friday Night Set</span><span>44:30</span><span>13 songs</span><span>8 drops</span><span>131 BPM</span></p>
-    <div class="strip" id="strip" role="img" aria-label="The set's 13 songs as a strip across its 44 minutes, with its 8 drops marked."></div>
+    <div class="strip" id="strip" role="img" aria-label="The set's 13 songs as a strip across its 44 minutes, with its 8 drops marked."><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><rect class="song-a" x="46.9" y="0" width="67.0" height="100"/><rect class="song-b" x="113.9" y="0" width="97.9" height="100"/><rect class="song-a" x="211.8" y="0" width="76.6" height="100"/><rect class="song-b" x="288.4" y="0" width="72.3" height="100"/><rect class="song-a" x="360.7" y="0" width="91.3" height="100"/><rect class="song-b" x="452.0" y="0" width="57.7" height="100"/><rect class="song-a" x="509.7" y="0" width="21.9" height="100"/><rect class="song-b" x="531.6" y="0" width="43.6" height="100"/><rect class="song-a" x="575.2" y="0" width="92.3" height="100"/><rect class="song-b" x="667.5" y="0" width="80.9" height="100"/><rect class="song-a" x="748.4" y="0" width="38.4" height="100"/><rect class="song-b" x="786.8" y="0" width="96.1" height="100"/><rect class="song-a" x="882.9" y="0" width="111.3" height="100"/><rect class="drop" x="56.6" y="0" width="3" height="100"/><rect class="drop" x="95.8" y="0" width="3" height="100"/><rect class="drop" x="243.3" y="0" width="3" height="100"/><rect class="drop" x="417.6" y="0" width="3" height="100"/><rect class="drop" x="596.0" y="0" width="3" height="100"/><rect class="drop" x="709.2" y="0" width="3" height="100"/><rect class="drop" x="757.9" y="0" width="3" height="100"/><rect class="drop" x="908.5" y="0" width="3" height="100"/></svg></div>
     <div class="label strip-scale" id="strip-scale" aria-hidden="true"></div>
     <p class="caption" id="set-caption">Each red line is a drop. BoothSync found them from the music alone, in under 5 minutes on an Apple silicon Mac, then made 765 cuts.</p>
   </section>
@@ -202,7 +213,7 @@
         <figure class="window shot">
           <picture>
             <source type="image/webp" srcset="shots/color-1440.webp 1440w, shots/color.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/color.jpg" srcset="shots/color-1440.jpg 1440w, shots/color.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Color step: scopes beside the picture, all three cameras, and Auto grade, looks, light, wheels and curves on the right." loading="lazy" decoding="async">
+            <img src="shots/color.jpg" srcset="shots/color-1440.jpg 1440w, shots/color.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Color step: scopes beside the picture, all three cameras, and the color tools on the right, open on Look." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -285,13 +296,13 @@
     </div>
   </section>
 
-  <!-- 8. The rest of 1.0 -->
+  <!-- 8. The rest of what it does -->
   <section class="wrap split also" aria-labelledby="also-title">
-    <h2 id="also-title">More in version 1.0</h2>
+    <h2 id="also-title">Also in BoothSync</h2>
     <dl class="rows">
       <div><dt>Room sound</dt><dd>Add a separate recorder, such as a Zoom H5, and mix the crowd in.</dd></div>
       <div><dt>Your settings</dt><dd>Use a preset for YouTube, Facebook, X or Vimeo, or set the size, format and bitrate yourself.</dd></div>
-      <div><dt>HDR</dt><dd>Save as HEVC or ProRes in HDR. Stage lights filmed in log or HDR come out brighter on an HDR screen.</dd></div>
+      <div><dt>HDR</dt><dd>Save as HEVC or ProRes in HDR, which keeps the extra brightness of stage lights filmed in log or HDR. It hasn't been checked on an HDR screen yet.</dd></div>
       <div><dt>Color areas</dt><dd>Change the color inside an oval or a rectangle, and have it follow the DJ on every camera.</dd></div>
       <div><dt>Watermark</dt><dd>Put your logo on every video. Drag it where you want it and make it any size.</dd></div>
       <div><dt>Vertical and square</dt><dd>Save the full set as 9:16, 4:5 or 1:1. Each camera can follow the DJ.</dd></div>
@@ -308,6 +319,7 @@
       <li>A Mac with Apple silicon (M1 or newer), on macOS 13 or later</li>
       <li>The recording from your mixer, for the whole set</li>
       <li>The files from two cameras or more, ideally one folder per camera</li>
+      <li>About 2 GB of free disk space for the app, and room for your videos. A 43-minute set saved in 4K is 15 to 20 GB.</li>
       <li>An internet connection the first time you open it, to download its engine (about 335 MB), and for your first set (84 MB)</li>
     </ul>
   </section>
@@ -316,7 +328,7 @@
     <h2 id="faq-title">Questions</h2>
     <div class="rows">
       <details><summary>macOS says it can't check the app</summary><p>BoothSync isn't signed with Apple yet. Open System Settings › Privacy &amp; Security and choose Open Anyway. You do this once for every update you install.</p></details>
-      <details><summary>Does it upload anything?</summary><p>No. All the work happens on your Mac. BoothSync goes online to check for a new version, to download its engine and what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link.</p></details>
+      <details><summary>Does it upload anything?</summary><p>Not your footage or your music. All the work happens on your Mac. BoothSync goes online to check for a new version, to download its engine and what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link. Song lookup is off unless you add your own AcoustID key. When you use it, BoothSync sends AcoustID your key and, for each unnamed song, a fingerprint of its sound and a length. A fingerprint is a string of numbers, not audio.</p></details>
       <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3. Log footage from Sony, Canon, Nikon, Panasonic, Fujifilm, Blackmagic and other cameras can be turned into normal color too, but those haven't been checked on real clips yet.</p></details>
       <details><summary>Do I need the mixer recording?</summary><p>Yes. Every camera is lined up with it, and it is the sound of the finished video.</p></details>
       <details><summary>Can I keep editing somewhere else?</summary><p>Yes. The Premiere export is tested in Premiere. The file for Resolve and Final Cut hasn't been tested inside those apps yet.</p></details>
@@ -341,6 +353,7 @@
         <div class="get">
           <a class="pill" id="download-2" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest">Download free for Mac</a>
           <p class="label meta" data-meta><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
+          <p class="get-note" data-device hidden></p>
         </div>
       </div>
       <ol class="install">
@@ -364,6 +377,7 @@
       <span>© 2026 Synced Up Media</span>
       <span class="grow"></span>
       <a href="#notes" data-notes hidden>Release notes</a>
+      <a href="https://github.com/Aaron-Wickham/boothsync/blob/main/docs/USER-GUIDE.md">User guide</a>
       <a href="licences.html">Licenses</a>
       <a href="https://github.com/Aaron-Wickham/boothsync-releases/issues">Help and feedback</a>
     </div>
