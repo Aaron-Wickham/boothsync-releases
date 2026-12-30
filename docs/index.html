@@ -37,9 +37,9 @@
   <div class="wrap top-row">
     <a class="brand" href="./"><img src="brand/lockup-horizontal-white.svg" width="176" height="32" alt="BoothSync, home"></a>
     <nav class="nav" aria-label="On this page">
+      <a href="#clips">Clips</a>
       <a href="#how">How it works</a>
       <a href="#looks">Looks</a>
-      <a href="#clips">Clips</a>
       <a href="#faq">Questions</a>
     </nav>
     <a class="btn-quiet top-dl" href="#download-band">Download free</a>
@@ -127,29 +127,70 @@
     </div>
   </section>
 
-  <!-- 3. What BoothSync makes: a saved clip. It waits for Play, then plays with its sound (site.js) -->
-  <section class="wrap result" id="result" aria-labelledby="result-title">
-    <div class="result-text">
-      <h2 id="result-title">A finished clip from the same set</h2>
-      <p class="lede">These are 30 seconds of a vertical clip BoothSync saved. It is cut between the three cameras on the beat, and the sound is the mixer recording.</p>
-    </div>
-    <div class="phone">
-      <video id="result-video" src="shots/result.mp4" poster="shots/result.jpg" width="720" height="1280" loop playsinline controls preload="none"
-        aria-label="A finished vertical clip: the DJ through a drop, cut between the cameras on the beat, with the mixer's sound."></video>
-      <div class="video-controls" id="result-controls" role="group" aria-label="The finished clip" hidden>
-        <button type="button" class="video-btn video-btn-main" id="result-playpause">Play</button>
-        <button type="button" class="video-btn" id="result-sound" aria-pressed="true">Sound off</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. The drops of one real set, drawn from shots/set.json -->
+  <!-- 3. The drops of one real set, drawn from shots/set.json -->
   <section class="wrap set" aria-labelledby="set-title">
     <h2 id="set-title">Drops found from the music</h2>
-    <p class="label set-facts" id="set-facts"><span>Friday Night Set</span><span>44:30</span><span>13 songs</span><span>8 drops</span><span>131 BPM</span></p>
-    <div class="strip" id="strip" role="img" aria-label="The set's 13 songs as a strip across its 44 minutes, with its 8 drops marked."><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><rect class="song-a" x="46.9" y="0" width="67.0" height="100"/><rect class="song-b" x="113.9" y="0" width="97.9" height="100"/><rect class="song-a" x="211.8" y="0" width="76.6" height="100"/><rect class="song-b" x="288.4" y="0" width="72.3" height="100"/><rect class="song-a" x="360.7" y="0" width="91.3" height="100"/><rect class="song-b" x="452.0" y="0" width="57.7" height="100"/><rect class="song-a" x="509.7" y="0" width="21.9" height="100"/><rect class="song-b" x="531.6" y="0" width="43.6" height="100"/><rect class="song-a" x="575.2" y="0" width="92.3" height="100"/><rect class="song-b" x="667.5" y="0" width="80.9" height="100"/><rect class="song-a" x="748.4" y="0" width="38.4" height="100"/><rect class="song-b" x="786.8" y="0" width="96.1" height="100"/><rect class="song-a" x="882.9" y="0" width="111.3" height="100"/><rect class="drop" x="56.6" y="0" width="3" height="100"/><rect class="drop" x="95.8" y="0" width="3" height="100"/><rect class="drop" x="243.3" y="0" width="3" height="100"/><rect class="drop" x="417.6" y="0" width="3" height="100"/><rect class="drop" x="596.0" y="0" width="3" height="100"/><rect class="drop" x="709.2" y="0" width="3" height="100"/><rect class="drop" x="757.9" y="0" width="3" height="100"/><rect class="drop" x="908.5" y="0" width="3" height="100"/></svg></div>
+    <p class="label set-facts" id="set-facts"><span>Friday Night Set</span><span>44:30</span><span>13 songs</span><span>18 drops</span><span>131 BPM</span></p>
+    <div class="strip" id="strip" role="img" aria-label="The set's 13 songs as a strip across its 44 minutes, with its 18 drops marked."><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><rect class="song-a" x="46.9" y="0" width="67.1" height="100"/><rect class="song-b" x="113.9" y="0" width="97.9" height="100"/><rect class="song-a" x="211.8" y="0" width="76.5" height="100"/><rect class="song-b" x="288.4" y="0" width="64.1" height="100"/><rect class="song-a" x="352.5" y="0" width="99.5" height="100"/><rect class="song-b" x="452.0" y="0" width="57.6" height="100"/><rect class="song-a" x="509.7" y="0" width="22.0" height="100"/><rect class="song-b" x="531.6" y="0" width="44.3" height="100"/><rect class="song-a" x="575.9" y="0" width="91.6" height="100"/><rect class="song-b" x="667.5" y="0" width="81.0" height="100"/><rect class="song-a" x="748.4" y="0" width="49.4" height="100"/><rect class="song-b" x="797.8" y="0" width="85.1" height="100"/><rect class="song-a" x="882.9" y="0" width="111.3" height="100"/><rect class="drop" x="56.6" y="0" width="3" height="100"/><rect class="drop" x="95.8" y="0" width="3" height="100"/><rect class="drop" x="131.8" y="0" width="3" height="100"/><rect class="drop" x="176.0" y="0" width="3" height="100"/><rect class="drop" x="243.3" y="0" width="3" height="100"/><rect class="drop" x="298.9" y="0" width="3" height="100"/><rect class="drop" x="315.3" y="0" width="3" height="100"/><rect class="drop" x="362.7" y="0" width="3" height="100"/><rect class="drop" x="417.6" y="0" width="3" height="100"/><rect class="drop" x="464.9" y="0" width="3" height="100"/><rect class="drop" x="530.1" y="0" width="3" height="100"/><rect class="drop" x="596.0" y="0" width="3" height="100"/><rect class="drop" x="683.1" y="0" width="3" height="100"/><rect class="drop" x="709.2" y="0" width="3" height="100"/><rect class="drop" x="757.9" y="0" width="3" height="100"/><rect class="drop" x="825.8" y="0" width="3" height="100"/><rect class="drop" x="908.5" y="0" width="3" height="100"/><rect class="drop" x="964.7" y="0" width="3" height="100"/></svg></div>
     <div class="label strip-scale" id="strip-scale" aria-hidden="true"></div>
-    <p class="caption" id="set-caption">Each red line is a drop. BoothSync found them from the music alone, in under 5 minutes on an Apple silicon Mac, then made 765 cuts.</p>
+    <p class="caption" id="set-caption">Each red line is a drop. BoothSync found them from the music alone, in under 4 minutes on an Apple silicon Mac, then made 922 cuts.</p>
+  </section>
+
+  <!-- 4. Clips: one to play (it waits for Play, then has its sound: site.js), one as the app frames it, then finished
+       frames of the set's best (desktop/scripts/capture-site.js) -->
+  <section class="wrap clips" id="clips" aria-labelledby="clips-title">
+    <div class="head">
+      <h2 id="clips-title">A vertical clip for every drop</h2>
+      <p class="lede">BoothSync puts the best ones first. Save one clip, or all of them together.</p>
+    </div>
+    <div class="pair">
+      <div class="pair-item">
+        <div class="pair-text">
+          <h3>A finished clip</h3>
+          <p>These are 30 seconds of a vertical clip BoothSync saved, cut on the beat, with the mixer's sound.</p>
+        </div>
+        <div class="phone">
+          <video id="result-video" src="shots/result.mp4" poster="shots/result.jpg" width="720" height="1280" loop playsinline controls preload="none"
+            aria-label="A finished vertical clip: the DJ through a drop, cut between the cameras on the beat, with the mixer's sound."></video>
+          <div class="video-controls" id="result-controls" role="group" aria-label="The finished clip" hidden>
+            <button type="button" class="video-btn video-btn-main" id="result-playpause">Play</button>
+            <button type="button" class="video-btn" id="result-sound" aria-pressed="true">Sound off</button>
+          </div>
+        </div>
+      </div>
+      <div class="pair-item">
+        <div class="pair-text">
+          <h3>Follow the DJ</h3>
+          <p>The 9:16 frame moves to keep the DJ in the shot. If it follows someone else, you click the right person.</p>
+        </div>
+        <picture class="phone">
+          <source type="image/webp" srcset="shots/clip-follow.webp 527w" sizes="(min-width: 641px) 300px, calc(100vw - 40px)">
+          <img src="shots/clip-follow.jpg" srcset="shots/clip-follow.jpg 527w" sizes="(min-width: 641px) 300px, calc(100vw - 40px)" width="527" height="936" alt="One clip in the app. A dashed box tracks the DJ, labeled Following the DJ." loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
+    <ul class="clip-row" tabindex="0" aria-label="Five finished clips">
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-1.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw">
+        <img src="shots/clip-tile-1.jpg" srcset="shots/clip-tile-1.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-2.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw">
+        <img src="shots/clip-tile-2.jpg" srcset="shots/clip-tile-2.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-3.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw">
+        <img src="shots/clip-tile-3.jpg" srcset="shots/clip-tile-3.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-4.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw">
+        <img src="shots/clip-tile-4.jpg" srcset="shots/clip-tile-4.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-5.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw">
+        <img src="shots/clip-tile-5.jpg" srcset="shots/clip-tile-5.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 641px) 18vw, 42vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+    </ul>
   </section>
 
   <!-- 5. How it works: a list of eight steps; site.js turns it into a row of step names over one large screen -->
@@ -270,66 +311,26 @@
   </div>
   </section>
 
-  <!-- 7. Clips: finished frames of the set's best clips, then one clip as the app shows it (desktop/scripts/capture-site.js) -->
-  <section class="wrap clips" id="clips" aria-labelledby="clips-title">
-    <div class="head">
-      <h2 id="clips-title">A vertical clip for every drop</h2>
-      <p class="lede">BoothSync puts the best ones first. Save one clip, or all of them together.</p>
-    </div>
-    <ul class="clip-row">
-      <li><picture>
-        <source type="image/webp" srcset="shots/clip-tile-1.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
-        <img src="shots/clip-tile-1.jpg" srcset="shots/clip-tile-1.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
-      </picture></li>
-      <li><picture>
-        <source type="image/webp" srcset="shots/clip-tile-2.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
-        <img src="shots/clip-tile-2.jpg" srcset="shots/clip-tile-2.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
-      </picture></li>
-      <li><picture>
-        <source type="image/webp" srcset="shots/clip-tile-3.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
-        <img src="shots/clip-tile-3.jpg" srcset="shots/clip-tile-3.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
-      </picture></li>
-      <li><picture>
-        <source type="image/webp" srcset="shots/clip-tile-4.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
-        <img src="shots/clip-tile-4.jpg" srcset="shots/clip-tile-4.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
-      </picture></li>
-      <li><picture>
-        <source type="image/webp" srcset="shots/clip-tile-5.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
-        <img src="shots/clip-tile-5.jpg" srcset="shots/clip-tile-5.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
-      </picture></li>
-    </ul>
-    <div class="follow">
-      <picture class="follow-shot">
-        <source type="image/webp" srcset="shots/clip-follow.webp 527w" sizes="(min-width: 761px) 340px, calc(100vw - 40px)">
-        <img src="shots/clip-follow.jpg" srcset="shots/clip-follow.jpg 527w" sizes="(min-width: 761px) 340px, calc(100vw - 40px)" width="527" height="936" alt="One clip in the app. A dashed box tracks the DJ, labeled Following the DJ." loading="lazy" decoding="async">
-      </picture>
-      <div class="follow-text">
-        <h3>Follow the DJ</h3>
-        <p>The 9:16 frame moves to keep the DJ in the shot. If it follows someone else, you click the right person.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8. The rest of what it does -->
-  <section class="wrap split also" aria-labelledby="also-title">
+  <!-- 7. The rest of what it does -->
+  <section class="wrap also" aria-labelledby="also-title">
     <h2 id="also-title">Also in BoothSync</h2>
-    <dl class="rows">
-      <div><dt>Things to check</dt><dd>Anything BoothSync isn't sure about is in one list, and flagged on the timeline. Press a flag to go there and fix it.</dd></div>
+    <dl class="also-grid">
+      <div><dt>Things to check</dt><dd>Anything BoothSync isn't sure about is flagged on the timeline and kept in one list.</dd></div>
       <div><dt>Snap</dt><dd>Drag along the timeline and it lands on drops, song starts, bars and beats.</dd></div>
       <div><dt>Room sound</dt><dd>Add a separate recorder, such as a Zoom H5, and mix the crowd in.</dd></div>
-      <div><dt>Your settings</dt><dd>Use a preset for YouTube, Shorts, Instagram, TikTok, Facebook, X or Vimeo, or set the size, format and bitrate yourself.</dd></div>
-      <div><dt>HDR</dt><dd>Save as HEVC or ProRes in HDR, which keeps the extra brightness of stage lights filmed in log or HDR. It hasn't been checked on an HDR screen yet.</dd></div>
-      <div><dt>Color areas</dt><dd>Change the color inside an oval or a rectangle, and have it follow the DJ on every camera.</dd></div>
-      <div><dt>Watermark</dt><dd>Put your logo on every video. Drag it where you want it and make it any size.</dd></div>
-      <div><dt>Vertical and square</dt><dd>Save the full set as 9:16, 4:5 or 1:1. Each camera can follow the DJ.</dd></div>
-      <div><dt>Queue</dt><dd>Line up several videos and keep editing while they save. A graded 43-minute set in 4K takes about 20 minutes on an M5 Mac.</dd></div>
-      <div><dt>Other editors</dt><dd>Export the cut to Premiere, or as a file for Resolve and Final Cut. Your color goes with it. You can also save the video as ProRes.</dd></div>
-      <div><dt>Your AI</dt><dd>Connect Claude, ChatGPT, Cursor or Gemini on your Mac and ask it to set up, cut, grade and export a set. It is off until you turn it on.</dd></div>
-      <div><dt>Private</dt><dd>Your footage and your music never leave your Mac. Your original files are never changed. An AI you connect sees still pictures from your set.</dd></div>
+      <div><dt>Your settings</dt><dd>Pick YouTube, Shorts, Instagram, TikTok, Facebook, X or Vimeo, or set the size and bitrate yourself.</dd></div>
+      <div><dt>HDR</dt><dd>Save HEVC or ProRes in HDR from log or HDR footage. It hasn't been checked on an HDR screen yet.</dd></div>
+      <div><dt>Color areas</dt><dd>Change the color inside an oval or a rectangle, and have it follow the DJ.</dd></div>
+      <div><dt>Watermark</dt><dd>Put your logo on every video, where you want it and at any size.</dd></div>
+      <div><dt>Vertical and square</dt><dd>Save the full set as 9:16, 4:5 or 1:1, with each camera following the DJ.</dd></div>
+      <div><dt>Queue</dt><dd>Keep editing while videos save. A graded 43-minute set in 4K takes about 20 minutes on an M5 Mac.</dd></div>
+      <div><dt>Other editors</dt><dd>Take the cut and its color to Premiere, or as a file for Resolve and Final Cut.</dd></div>
+      <div><dt>Your AI</dt><dd>Connect Claude, ChatGPT, Cursor or Gemini to set up, cut, grade and export a set. It is off until you turn it on.</dd></div>
+      <div><dt>Private</dt><dd>Your footage and your music never leave your Mac, and your original files are never changed. An AI you connect sees still pictures from your set.</dd></div>
     </dl>
   </section>
 
-  <!-- 9. Needs and questions -->
+  <!-- 8. Needs and questions -->
   <section class="wrap split needs" aria-labelledby="needs-title">
     <h2 id="needs-title">What you need</h2>
     <ul class="rows">
@@ -362,7 +363,7 @@
     </div>
   </section>
 
-  <!-- 10. Download: the page's last word, with the three things to do -->
+  <!-- 9. Download: the page's last word, with the three things to do -->
   <section class="light band" id="download-band" aria-labelledby="band-title">
     <div class="wrap">
       <div class="band-top">

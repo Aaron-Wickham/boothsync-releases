@@ -1,24 +1,14 @@
 {
   "product": "BoothSync",
-  "version": "1.0.79",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.79/BoothSync-1.0.79-arm64.dmg",
-  "notes": "Export is now the last step, after Clips, and has a page of its own. Tick the full video, the clips you want, or both, then save them all with one button. And 13 more.",
-  "size": 119294932,
-  "sha256": "9532b5cdf6ba73c1b8d2042770bef37dd44427d8441946a9ed673d8b4c83b353",
+  "version": "1.0.84",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.84/BoothSync-1.0.84-arm64.dmg",
+  "notes": "Auto grade now corrects a camera that films a white wall too warm, so its picture is closer to the others when the room lights are on. Match color gets closer when one camera shows a white wall as cream. Projects you already matched stay as they are until you turn Match color on again. And 2 more.",
+  "size": 119291735,
+  "sha256": "393afd2acd9c217838d640e976c64b52e6fd68e7de77c57738b6b97c330db5c2",
   "items": [
-    "Export is now the last step, after Clips, and has a page of its own. Tick the full video, the clips you want, or both, then save them all with one button.",
-    "Before you save, Export shows how much space everything will take, about how long it will take, and how much space is free. While videos are saving it shows how each one is getting on, and lets you try a failed one again.",
-    "All your clips share one set of export settings: shape, preset, length, watermark, sound and file names.",
-    "Everything BoothSync isn't sure about is in one list. A yellow flag at the top shows how many things to check, and flags on the timeline show where they are. Press one to fix it there, or say \"It's fine\".",
-    "Snap: drag along the timeline and it lands on drops, song starts, bars and beats. Turn it on or off with the Snap button or the G key.",
-    "Dragging along the timeline shows many more pictures, and close up it is smooth. Playback no longer skips frames.",
-    "The space bar plays and pauses wherever you last clicked. It only types a space when you're in a text field.",
-    "The timeline's times are easier to read, and each song is its own block.",
-    "Buttons, fields, menus and choices share one shape and one set of sizes on every screen, and numbers sit in one box with their unit.",
-    "Clips says once how many changed since they were saved, and Export shows only the presets that fit the video's shape.",
-    "When Export can't save, the reason is written next to the Save button.",
-    "Buttons and tabs no longer keep a white outline after you click them. Moving with Tab still shows where you are.",
-    "On a small open clip, a long camera name no longer covers the DJ.",
-    "Color's bar stays on one line in a small window. \"Warn on clipping\" moved to the View menu."
+    "Auto grade now corrects a camera that films a white wall too warm, so its picture is closer to the others when the room lights are on.",
+    "Match color gets closer when one camera shows a white wall as cream. Projects you already matched stay as they are until you turn Match color on again.",
+    "The website shows more of the app straight away, is shorter to read, and works better on a phone. On a phone, one button sends the page to your Mac.",
+    "Fixed: if re-cutting fails while the To check list is open, BoothSync now says so on the Cuts row, with Try again."
   ]
 }

@@ -59,6 +59,7 @@ function deviceKind({ ua = "", touch = 0, arch = "" }) {
 const deviceNote = (kind) => ({
   intel: "This looks like an Intel Mac. BoothSync needs Apple silicon (M1 or newer).",
   other: "BoothSync is a Mac app. Open this page on your Mac to download it.",
+  send: "BoothSync is a Mac app. Send yourself this page and download it there.",
 })[kind] || "";
 
 async function thisDevice() {
@@ -72,13 +73,28 @@ async function thisDevice() {
   return deviceKind({ ua: nav.userAgent, touch: nav.maxTouchPoints, arch });
 }
 
+/** On a phone the download buttons open its share sheet with this page (AirDrop, Messages, Mail): the app can't run there. */
+function sendInstead() {
+  for (const id of ["download", "download-2"]) {
+    const button = document.getElementById(id);
+    button.textContent = "Send to my Mac";
+    button.setAttribute("role", "button");
+    button.addEventListener("click", (e) => {
+      e.preventDefault();
+      navigator.share({ title: "BoothSync", url: location.origin + location.pathname }).catch(() => {}); // closed without sending
+    });
+  }
+}
+
 /** How many of the release's changes show before "more changes" is opened. */
 const NOTES_SHOWN = 4;
 
 async function show() {
   const device = await thisDevice();
+  const sends = device === "other" && typeof navigator.share === "function";
+  if (sends) sendInstead();
   for (const el of document.querySelectorAll("[data-device]")) {
-    el.textContent = deviceNote(device);
+    el.textContent = deviceNote(sends ? "send" : device);
     el.hidden = !el.textContent;
   }
   let feed = null;
