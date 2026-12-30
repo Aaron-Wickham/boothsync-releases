@@ -1,23 +1,20 @@
 {
   "product": "BoothSync",
-  "version": "1.0.66",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.66/BoothSync-1.0.66-arm64.dmg",
-  "notes": "Connect an AI: Claude, ChatGPT's Mac app, Cursor or Gemini CLI can now work in BoothSync for you. It can set up a project, bring in the files, make the cuts, grade the color, add clips and save the videos. Turn it on in Settings; it is off until you do. And 12 more.",
-  "size": 119335460,
-  "sha256": "ee2dd48603f9bc2d6a75b156fb4a04df918375d5f548c8575e89e7e5f73af288",
+  "version": "1.0.67",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.67/BoothSync-1.0.67-arm64.dmg",
+  "notes": "Sync now opens on all your cameras at once. Press Play to check and watch every camera against the music, from the start, middle or end of the set. Each camera says how sure the match is. When every camera is in time, Import's button goes straight to Drops. And 8 more.",
+  "size": 119334501,
+  "sha256": "404025c314cf002cb3766cd09c2bc28b8728c41267394075d5ff07ad9aa0b2a7",
   "items": [
-    "Connect an AI: Claude, ChatGPT's Mac app, Cursor or Gemini CLI can now work in BoothSync for you. It can set up a project, bring in the files, make the cuts, grade the color, add clips and save the videos. Turn it on in Settings; it is off until you do.",
-    "What an AI changes on the timeline can be undone with ⌘Z, like your own changes.",
-    "The side panels are easier to read. Each setting is one line that says what it is set to; click the line to change it.",
-    "Export has one-press choices for YouTube Shorts, Instagram and TikTok.",
-    "On Color, each tool says what it changes, and has its own reset.",
-    "You can turn the watermark on or off from a clip's own panel.",
-    "Auto grade now judges faces by the people nearest the camera. People standing in the dark at the back no longer make it lift and flatten the whole picture.",
-    "Auto grade now matches your cameras as they are shown when only some of them have a look (Punchy on one camera, say). Press Grade again on Color to get both.",
-    "On Clips, choose Select, tick the clips you want, and pick a Length (15, 30, 45 or 60 seconds) to make them all that long at once. Each clip keeps its start, and Undo is in the message that follows.",
-    "A clip's color now always follows the full set's, also where the clip starts partway through a cut or was re-cut to another camera.",
-    "Typing in a text box (the artist name, a file name) no longer sets off keyboard shortcuts.",
-    "The arrow keys always move the playhead, also right after you click a setting in a side panel.",
-    "When the Next button at the top is off, it now says why on one line (\"Waiting for sync\") in place of the two cramped lines."
+    "Sync now opens on all your cameras at once. Press Play to check and watch every camera against the music, from the start, middle or end of the set. Each camera says how sure the match is.",
+    "When every camera is in time, Import's button goes straight to Drops.",
+    "BoothSync tells you when a camera maker's color file flattens strong colored light, and one button goes back to BoothSync's own conversion. The Color screen says where a camera loses detail in strong light.",
+    "A connected AI can now do far more: fix song names, sections and drops, set the pace of cuts, motion, detail, color files, every export option, the watermark and each clip.",
+    "Drops open on the DJ camera more reliably, and your cuts are made again once. Locked cuts stay.",
+    "Zooms keep the DJ's head in the frame, and a 4K camera in a 4K video now moves a little with Keep sharp on.",
+    "Sections with the bass in full are no longer called Breakdown or Build.",
+    "Fixed: the top bar on Import stays in place when you scroll down a long page.",
+    "Fixed: the watermark starts in the top right on upright videos, and says which videos it is on. Export says why a fade of 0 s can't be picked.",
+    "Fixed: an upload copy of your mix is no longer added as room sound, and track files get cleaner names."
   ]
 }
