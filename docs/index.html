@@ -67,17 +67,10 @@
           <a class="pill" id="download" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest"><span id="download-label">Download free for Mac</span></a>
           <a class="pill pill-line" id="watch" href="#stage">Watch a drop with sound</a>
         </div>
-        <p class="label meta" id="meta"><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
         <p class="get-note" data-device hidden></p>
       </div>
     </div>
     <figure class="stage" id="stage">
-      <!-- the camera tag, once: the set's own clock while the drop plays (site.js), from shots/shots.json -->
-      <div class="label tag-row" aria-hidden="true">
-        <span class="tag">REC<span class="dot"></span></span>
-        <span id="timecode">00:10:48</span>
-        <span class="tag-set">Friday Night Set</span>
-      </div>
       <div class="window shot">
         <video id="drop-video" src="shots/drop.mp4" poster="shots/drop.jpg" width="1440" height="900" muted loop playsinline controls preload="none"
           aria-label="BoothSync playing through a drop of a real set. The picture switches between cameras on the beat while the cuts slide past on the timeline."></video>
@@ -203,8 +196,8 @@
         <p class="step-line">Drop in the folder that holds the set. BoothSync sorts it into music, cameras and room sound.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/import-1440.webp 1440w, shots/import.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/import.jpg" srcset="shots/import-1440.jpg 1440w, shots/import.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Import step: the mixer recording and three cameras, each marked Ready." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/import-1440.webp 1440w, shots/import.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/import.jpg" srcset="shots/import-1440.jpg 1440w, shots/import.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Import step: the mixer recording and three cameras, each marked Ready." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -213,8 +206,8 @@
         <p class="step-line">Every camera plays at once, in time with the music. Press Play to check and watch the hands.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/sync-1440.webp 1440w, shots/sync.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/sync.jpg" srcset="shots/sync-1440.jpg 1440w, shots/sync.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Sync step: all three cameras side by side, each marked In time, with one button to play them together." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/sync-1440.webp 1440w, shots/sync.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/sync.jpg" srcset="shots/sync-1440.jpg 1440w, shots/sync.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Sync step: all three cameras side by side, each marked In time, with one button to play them together." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -223,8 +216,8 @@
         <p class="step-line">Each drop gets a card that asks if it is one. Answer yes or no, or press D to mark one it missed.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/drops-1440.webp 1440w, shots/drops.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/drops.jpg" srcset="shots/drops-1440.jpg 1440w, shots/drops.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Drops step: the picture on a drop, the timeline with each drop in red, and a list asking whether each one is a drop." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/drops-1440.webp 1440w, shots/drops.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/drops.jpg" srcset="shots/drops-1440.jpg 1440w, shots/drops.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Drops step: the picture on a drop, the timeline with each drop in red, and a list asking whether each one is a drop." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -233,8 +226,8 @@
         <p class="step-line">BoothSync makes the first cut. Click any cut to change its camera or length.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/cuts-1440.webp 1440w, shots/cuts.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/cuts.jpg" srcset="shots/cuts-1440.jpg 1440w, shots/cuts.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Cuts step: the DJ on camera as a drop lands, with every cut on the timeline below." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/cuts-1440.webp 1440w, shots/cuts.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/cuts.jpg" srcset="shots/cuts-1440.jpg 1440w, shots/cuts.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Cuts step: the DJ on camera as a drop lands, with every cut on the timeline below." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -243,8 +236,8 @@
         <p class="step-line">Eight presets add zooms and hits, from Still to Strobe.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/motion-1440.webp 1440w, shots/motion.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/motion.jpg" srcset="shots/motion-1440.jpg 1440w, shots/motion.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Motion step: presets such as Still and Subtle beside the picture." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/motion-1440.webp 1440w, shots/motion.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/motion.jpg" srcset="shots/motion-1440.jpg 1440w, shots/motion.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Motion step: presets such as Still and Subtle beside the picture." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -253,8 +246,8 @@
         <p class="step-line">Auto grade makes your cameras look good and match. You can also grade the whole set, one camera or a single cut, and use your own LUTs.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/color-1440.webp 1440w, shots/color.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/color.jpg" srcset="shots/color-1440.jpg 1440w, shots/color.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Color step: scopes beside the picture, all three cameras, and the color tools on the right, open on Look." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/color-1440.webp 1440w, shots/color.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/color.jpg" srcset="shots/color-1440.jpg 1440w, shots/color.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Color step: scopes beside the picture, all three cameras, and the color tools on the right, open on Look." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -263,8 +256,8 @@
         <p class="step-line">Each drop becomes a vertical clip for Reels, TikTok and Shorts.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Clips step: eight vertical clips of the DJ, the best ones first, with Save all clips at the top." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Clips step: eight vertical clips of the DJ, the best ones first, with Save all clips at the top." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -273,8 +266,8 @@
         <p class="step-line">Pick the full video, your clips or both. BoothSync saves them all from your original files.</p>
         <figure class="window shot">
           <picture>
-            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Export step: the full video and the clips to pick from, the settings beside them, and the save button." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Export step: the full video and the clips to pick from, the settings beside them, and the save button." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -367,10 +360,9 @@
   <section class="light band" id="download-band" aria-labelledby="band-title">
     <div class="wrap">
       <div class="band-top">
-        <h2 id="band-title">Download BoothSync</h2>
+        <h2 id="band-title">Download <img src="brand/wordmark-black.svg" width="544" height="112" alt="BoothSync"></h2>
         <div class="get">
           <a class="pill" id="download-2" href="https://github.com/Aaron-Wickham/boothsync-releases/releases/latest">Download free for Mac</a>
-          <p class="label meta" data-meta><span class="nowrap">Apple silicon</span> · <span class="nowrap">macOS 13 or later</span></p>
           <p class="get-note" data-device hidden></p>
         </div>
       </div>

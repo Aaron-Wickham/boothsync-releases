@@ -1,36 +1,7 @@
-// The download button, the version line and the release notes, from latest.json beside this page: the
+// The download buttons and the release notes, from latest.json beside this page: the
 // same file the app reads to tell a newer BoothSync is out (desktop/scripts/write-feed.js writes it).
 // Without latest.json (or without scripts) both buttons still work: they go to the latest release's page.
 "use strict";
-
-/** A .dmg's size as the Finder says it: "556 MB", "1.2 GB" (decimal units). */
-function formatSize(bytes) {
-  const n = Number(bytes);
-  if (!Number.isFinite(n) || n <= 0) return "";
-  if (n >= 1e9) return `${(n / 1e9).toFixed(1)} GB`;
-  return `${Math.max(1, Math.round(n / 1e6))} MB`;
-}
-
-/** ["Version 0.1.0", "Apple silicon", "macOS 13 or later", "556 MB"]; without a feed, the Mac it needs. */
-function metaParts(feed) {
-  const parts = ["Apple silicon", "macOS 13 or later"];
-  if (feed && typeof feed.version === "string") parts.unshift(`Version ${feed.version}`);
-  const size = formatSize(feed && feed.size);
-  if (size) parts.push(size);
-  return parts;
-}
-const metaLine = (feed) => metaParts(feed).join(" · ");
-
-/** The line under each download button, each part kept whole when it wraps on a phone. */
-function showMeta(feed) {
-  for (const meta of document.querySelectorAll("#meta, [data-meta]")) {
-    meta.replaceChildren();
-    metaParts(feed).forEach((part, i) => {
-      if (i) meta.append(" · ");
-      meta.append(Object.assign(document.createElement("span"), { className: "nowrap", textContent: part }));
-    });
-  }
-}
 
 /**
  * The feed's download link, on the releases repo's current name. The feed keeps the old name on purpose
@@ -107,7 +78,6 @@ async function show() {
   if (!usable(feed)) return;
   // a phone or a PC keeps the link to the release's page: a tap there shouldn't fetch a 120 MB Mac disk image
   if (device !== "other") for (const id of ["download", "download-2"]) document.getElementById(id).href = downloadUrl(feed.url);
-  showMeta(feed);
   const items = noteItems(feed);
   if (items.length) {
     document.getElementById("notes-title").textContent = `What's new in ${feed.version}`;
@@ -335,40 +305,23 @@ function watch() {
   });
 }
 
-/** Where in the set a moment of the drop video is, as a camera's clock shows it: "00:10:53". */
-function setClock(start, at) {
-  const t = Math.max(0, Math.floor(Number(start) + Number(at)));
-  return Number.isFinite(t) ? [t / 3600, (t / 60) % 60, t % 60].map((n) => String(Math.floor(n)).padStart(2, "0")).join(":") : "";
-}
-
 /** A camera's tag as the app names it: "GOPRO 1 / Wide" (site.css sets it in capitals); "" without a label. */
 const camTag = (shot) => (shot && shot.label ? [shot.label, shot.role].filter(Boolean).join(" / ") : "");
 
-/** The set's own time while the drop plays: `start` is the video's first moment in the set. */
-function runClock(start) {
-  const video = document.getElementById("drop-video");
-  const out = document.getElementById("timecode");
-  if (!video || !out || !(start >= 0)) return;
-  const tick = () => (out.textContent = setClock(start, video.currentTime));
-  video.addEventListener("timeupdate", tick);
-  tick();
-}
-
-/** What the pictures say of themselves (shots/shots.json, from the same capture): the clock over the drop, each camera's name. */
+/** What the pictures say of themselves (shots/shots.json, from the same capture): each camera's name. */
 async function showShots() {
   try {
     const res = await fetch("shots/shots.json", { cache: "no-cache" });
     if (!res.ok) return;
     const { shots } = await res.json();
     const named = (name) => shots.find((s) => s.name === name);
-    runClock((named("drop") || {}).start);
     for (const n of [1, 2, 3]) {
       const tag = document.getElementById(`cam-${n}-tag`);
       const words = camTag(named(`cam-${n}`));
       if (tag && words) tag.textContent = words;
     }
   } catch {
-    /* the clock and the names stay as written in the page */
+    /* the names stay as written in the page */
   }
 }
 
@@ -440,7 +393,7 @@ function steps() {
   seen.observe(list);
 }
 
-if (typeof module !== "undefined") module.exports = { camTag, clock, deviceKind, deviceNote, downloadUrl, formatSize, metaLine, nextStep, noteItems, setCaption, setClock, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
+if (typeof module !== "undefined") module.exports = { camTag, clock, deviceKind, deviceNote, downloadUrl, nextStep, noteItems, setCaption, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
 else {
   show();
   showSet();

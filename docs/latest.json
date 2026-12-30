@@ -1,14 +1,12 @@
 {
   "product": "BoothSync",
-  "version": "1.0.84",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.84/BoothSync-1.0.84-arm64.dmg",
-  "notes": "Auto grade now corrects a camera that films a white wall too warm, so its picture is closer to the others when the room lights are on. Match color gets closer when one camera shows a white wall as cream. Projects you already matched stay as they are until you turn Match color on again. And 2 more.",
-  "size": 119291735,
-  "sha256": "393afd2acd9c217838d640e976c64b52e6fd68e7de77c57738b6b97c330db5c2",
+  "version": "1.0.85",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.85/BoothSync-1.0.85-arm64.dmg",
+  "notes": "Fixed: when re-cutting a clip fails, BoothSync says so once, and Try again always re-cuts the clip. On a phone, the website shows the app's pictures whole, inside the page.",
+  "size": 119291812,
+  "sha256": "357f32893e930f804a81be9377ef1a0e7765b7f9736b167419bf20c10b3b3603",
   "items": [
-    "Auto grade now corrects a camera that films a white wall too warm, so its picture is closer to the others when the room lights are on.",
-    "Match color gets closer when one camera shows a white wall as cream. Projects you already matched stay as they are until you turn Match color on again.",
-    "The website shows more of the app straight away, is shorter to read, and works better on a phone. On a phone, one button sends the page to your Mac.",
-    "Fixed: if re-cutting fails while the To check list is open, BoothSync now says so on the Cuts row, with Try again."
+    "Fixed: when re-cutting a clip fails, BoothSync says so once, and Try again always re-cuts the clip.",
+    "On a phone, the website shows the app's pictures whole, inside the page."
   ]
 }

@@ -1,6 +1,6 @@
 /* BoothSync's website, in Synced Up Media's brand (Brand Kit V1): black, white and two grays, Geist for words,
    Geist Mono in wide capitals for camera details, 16px cards, 11px tiles, pill buttons. The footage is the color.
-   The one red is REC red (--rec), for the REC tag and for drops. No other color goes in this file, only these
+   The one red is REC red (--rec), for drops. No other color goes in this file, only these
    and see-through black or white (desktop/test/release-site.test.js checks). Nothing loads from anywhere else:
    fonts/ are the app's own, shots/ come from the real app (desktop/scripts/capture-site.js), brand/ holds the
    logos as the brand kits ship them. */
@@ -129,7 +129,6 @@ h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing:
 .hero-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px 56px; margin-top: clamp(20px, 2.2vw, 32px); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .get { display: flex; flex-direction: column; gap: 14px; flex: none; }
-.meta { letter-spacing: 0.02em; }
 .get-note { max-width: 24em; font-size: var(--t-small); line-height: 1.4; text-wrap: pretty; }
 @media (max-width: 1080px) { .hero-row { flex-direction: column; } .get { flex: initial; } }
 /* with room for it, the words and the buttons stand beside the headline, so the app is on the first screen */
@@ -144,20 +143,16 @@ h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing:
 }
 @media (max-width: 640px) { .get, .actions { width: 100%; } .actions .pill { flex: 1 1 100%; } .get > .pill { flex: none; width: 100%; } }
 .stage { margin-top: clamp(28px, 3vw, 40px); }
-/* the REC camera tag, as the brand draws it: white, black mono capitals, a dot. Here the dot is red: it is the set's recording */
-.tag-row { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; font-variant-numeric: tabular-nums; color: var(--text); }
+/* the brand's camera tag: white, black mono capitals */
 .tag { display: inline-flex; align-items: center; gap: 10px; height: 26px; padding: 0 10px 0 11px; border-radius: 13px; background: var(--white); color: var(--black); }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--rec); }
-.tag-set { margin-left: auto; color: var(--text-muted); }
 .window { border-radius: var(--radius); overflow: hidden; background: var(--fill); box-shadow: 0 0 0 1px var(--border); }
 .shot img, .shot video { display: block; width: 100%; height: auto; aspect-ratio: 1440 / 900; }
 .stage-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: var(--target); margin-top: 16px; font-size: var(--t-small); color: var(--text-muted); }
 .video-controls { display: flex; gap: 8px; flex: none; }
 .video-btn { min-width: 92px; }
-/* on a phone a whole app window is too small to read: show its left part (picture and timeline), edge to edge */
+/* on a phone the whole app window, inside the page's margins like everything else */
 @media (max-width: 640px) {
-  .shot { margin-left: calc(var(--pad) * -1); margin-right: calc(var(--pad) * -1); border-radius: 0; }
-  .shot img, .shot video { aspect-ratio: 1090 / 900; object-fit: cover; object-position: left top; }
+  .shot { border-radius: var(--radius-tile); }
   .stage-foot { flex-wrap: wrap; }
 }
 
@@ -292,6 +287,8 @@ details p { margin-top: 10px; color: var(--text-muted); max-width: 36em; text-wr
 .band { margin-top: var(--section); padding: var(--section) 0; }
 .band-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 32px 48px; flex-wrap: wrap; }
 .band h2 { font-size: clamp(41px, 7vw, 96px); letter-spacing: -0.045em; line-height: 0.98; }
+/* the kit's wordmark as a word of the heading: 1.12em sets its letters at the heading's size, on its baseline */
+.band h2 img { display: inline-block; width: auto; height: 1.12em; margin: -0.1em -0.08em; vertical-align: -0.3em; }
 .band .get { align-items: flex-start; }
 @media (min-width: 900px) { .band-top { flex-wrap: nowrap; } .band .get { width: 300px; } .band .get > .pill { width: 100%; } }
 .install { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; margin-top: clamp(56px, 6vw, 88px); counter-reset: step; }
