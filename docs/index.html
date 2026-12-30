@@ -217,16 +217,6 @@
           </picture>
         </figure>
       </li>
-      <li class="step" id="step-export">
-        <h3>Export</h3>
-        <p class="step-line">Pick YouTube 4K or another preset, and BoothSync saves the finished video from your original files.</p>
-        <figure class="window shot">
-          <picture>
-            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
-            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Export step: the start and end of the set, the room sound, and the Save as MP4 button." loading="lazy" decoding="async">
-          </picture>
-        </figure>
-      </li>
       <li class="step" id="step-clips">
         <h3>Clips</h3>
         <p class="step-line">Each drop becomes a vertical clip for Reels, TikTok and Shorts.</p>
@@ -234,6 +224,16 @@
           <picture>
             <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
             <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Clips step: eight vertical clips of the DJ, the best ones first, with Save all clips at the top." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </li>
+      <li class="step" id="step-export">
+        <h3>Export</h3>
+        <p class="step-line">Pick the full video, your clips or both. BoothSync saves them all from your original files.</p>
+        <figure class="window shot">
+          <picture>
+            <source type="image/webp" srcset="shots/export-1440.webp 1440w, shots/export.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw">
+            <img src="shots/export.jpg" srcset="shots/export-1440.jpg 1440w, shots/export.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), 134vw" width="2880" height="1800" alt="The Export step: the full video and the clips to pick from, the settings beside them, and the save button." loading="lazy" decoding="async">
           </picture>
         </figure>
       </li>
@@ -270,25 +270,39 @@
   </div>
   </section>
 
-  <!-- 7. Clips: both pictures are cut from the app's own screens (site.css, .crop) -->
+  <!-- 7. Clips: finished frames of the set's best clips, then one clip as the app shows it (desktop/scripts/capture-site.js) -->
   <section class="wrap clips" id="clips" aria-labelledby="clips-title">
     <div class="head">
       <h2 id="clips-title">A vertical clip for every drop</h2>
       <p class="lede">BoothSync puts the best ones first. Save one clip, or all of them together.</p>
     </div>
-    <div class="crop crop-row">
-      <picture>
-        <source type="image/webp" srcset="shots/clips-1440.webp 1440w, shots/clips.webp 2880w" sizes="(min-width: 1360px) 1325px, (min-width: 641px) 97vw, 230vw">
-        <img src="shots/clips.jpg" srcset="shots/clips-1440.jpg 1440w, shots/clips.jpg 2880w" sizes="(min-width: 1360px) 1325px, (min-width: 641px) 97vw, 230vw" width="2880" height="1800" alt="Seven vertical clips from one set, each framed on the DJ under different club lights." loading="lazy" decoding="async">
-      </picture>
-    </div>
+    <ul class="clip-row">
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-1.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
+        <img src="shots/clip-tile-1.jpg" srcset="shots/clip-tile-1.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-2.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
+        <img src="shots/clip-tile-2.jpg" srcset="shots/clip-tile-2.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-3.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
+        <img src="shots/clip-tile-3.jpg" srcset="shots/clip-tile-3.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-4.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
+        <img src="shots/clip-tile-4.jpg" srcset="shots/clip-tile-4.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+      <li><picture>
+        <source type="image/webp" srcset="shots/clip-tile-5.webp 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw">
+        <img src="shots/clip-tile-5.jpg" srcset="shots/clip-tile-5.jpg 720w" sizes="(min-width: 1360px) 243px, (min-width: 761px) 18vw, 46vw" width="720" height="1280" alt="A vertical clip of the set, framed on the DJ." loading="lazy" decoding="async">
+      </picture></li>
+    </ul>
     <div class="follow">
-      <div class="crop crop-phone">
-        <picture>
-          <source type="image/webp" srcset="shots/clip-1440.webp 1440w, shots/clip.webp 2880w" sizes="(min-width: 901px) 1820px, 1500px">
-          <img src="shots/clip.jpg" srcset="shots/clip-1440.jpg 1440w, shots/clip.jpg 2880w" sizes="(min-width: 901px) 1820px, 1500px" width="2880" height="1800" alt="One clip in the app. A dashed box tracks the DJ, labeled Following the DJ." loading="lazy" decoding="async">
-        </picture>
-      </div>
+      <picture class="follow-shot">
+        <source type="image/webp" srcset="shots/clip-follow.webp 527w" sizes="(min-width: 761px) 340px, calc(100vw - 40px)">
+        <img src="shots/clip-follow.jpg" srcset="shots/clip-follow.jpg 527w" sizes="(min-width: 761px) 340px, calc(100vw - 40px)" width="527" height="936" alt="One clip in the app. A dashed box tracks the DJ, labeled Following the DJ." loading="lazy" decoding="async">
+      </picture>
       <div class="follow-text">
         <h3>Follow the DJ</h3>
         <p>The 9:16 frame moves to keep the DJ in the shot. If it follows someone else, you click the right person.</p>
@@ -300,6 +314,8 @@
   <section class="wrap split also" aria-labelledby="also-title">
     <h2 id="also-title">Also in BoothSync</h2>
     <dl class="rows">
+      <div><dt>Things to check</dt><dd>Anything BoothSync isn't sure about is in one list, and flagged on the timeline. Press a flag to go there and fix it.</dd></div>
+      <div><dt>Snap</dt><dd>Drag along the timeline and it lands on drops, song starts, bars and beats.</dd></div>
       <div><dt>Room sound</dt><dd>Add a separate recorder, such as a Zoom H5, and mix the crowd in.</dd></div>
       <div><dt>Your settings</dt><dd>Use a preset for YouTube, Shorts, Instagram, TikTok, Facebook, X or Vimeo, or set the size, format and bitrate yourself.</dd></div>
       <div><dt>HDR</dt><dd>Save as HEVC or ProRes in HDR, which keeps the extra brightness of stage lights filmed in log or HDR. It hasn't been checked on an HDR screen yet.</dd></div>
@@ -362,7 +378,6 @@
         <li><h3>Drag BoothSync to Applications</h3><p>Then open it from there. The first time, it downloads its engine.</p></li>
         <li><h3>Choose Open Anyway</h3><p>macOS will say it can't check the app. Open System Settings › Privacy &amp; Security and choose Open Anyway, once for each version.</p></li>
       </ol>
-      <p class="checksum" id="checksum" hidden><span class="checksum-label">SHA-256</span> <code id="checksum-value" title="Check the download with: shasum -a 256 BoothSync-*.dmg"></code> <button type="button" class="checksum-copy" id="checksum-copy">Copy</button></p>
     </div>
   </section>
 </main>
@@ -375,12 +390,13 @@
       <img src="brand/synced-up-media-wordmark-white.svg" width="242" height="76" alt="Synced Up Media">
     </div>
     <div class="foot-row">
-      <span>© 2026 Synced Up Media</span>
-      <span class="grow"></span>
-      <a href="#notes" data-notes hidden>Release notes</a>
-      <a href="https://github.com/Aaron-Wickham/boothsync/blob/main/docs/USER-GUIDE.md">User guide</a>
-      <a href="licences.html">Licenses</a>
-      <a href="https://github.com/Aaron-Wickham/boothsync-releases/issues">Help and feedback</a>
+      <span class="foot-copy">© 2026 Synced Up Media</span>
+      <nav class="foot-links" aria-label="More">
+        <a href="#notes" data-notes hidden>Release notes</a>
+        <a href="https://github.com/Aaron-Wickham/boothsync/blob/main/docs/USER-GUIDE.md">User guide</a>
+        <a href="licences.html">Licenses</a>
+        <a href="https://github.com/Aaron-Wickham/boothsync-releases/issues">Help and feedback</a>
+      </nav>
     </div>
   </div>
 </footer>

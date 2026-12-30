@@ -107,7 +107,7 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .video-btn:hover { background: var(--fill-2); }
 .video-btn-main { background: var(--white); color: var(--black); }
 .video-btn-main:hover { background: var(--line); }
-.pill:focus-visible, .btn-quiet:focus-visible, .video-btn:focus-visible, .tab:focus-visible, .checksum-copy:focus-visible { border-radius: 30px; }
+.pill:focus-visible, .btn-quiet:focus-visible, .video-btn:focus-visible, .tab:focus-visible { border-radius: 30px; }
 
 /* hero */
 .hero { padding-top: clamp(28px, 3.6vw, 52px); }
@@ -192,8 +192,9 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
 .one-at-a-time h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .one-at-a-time .step-line { margin-top: 0; color: var(--text); }
 @media (max-width: 760px) {
-  .tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 36px; }
-  .tab { height: 44px; font-size: 16px; }
+  /* two rows of four: tiles of their own, as in the camera grid, since a pill can't hold two rows */
+  .tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; margin-top: 32px; padding: 0; border-radius: 0; background: none; }
+  .tab { height: 48px; border-radius: var(--radius-tile); background: var(--fill); font-size: 15px; }
   .one-at-a-time .step-line { min-height: 2.8em; margin-bottom: 20px; }
 }
 
@@ -214,21 +215,20 @@ h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; font-weight: 600; lett
   .rhythm { height: 44px; margin-top: 10px; }
 }
 
-/* clips: parts of the app's own screens. A crop is x, y, w, h in the 1440 × 900 window; it scales by itself.
-   If the Clips screens move in the app, measure these again on the shots/*-1440.jpg they come from. */
-.crop { position: relative; overflow: hidden; aspect-ratio: var(--w) / var(--h); }
-.crop img { position: absolute; max-width: none; width: calc(1440 / var(--w) * 100%); height: auto; left: calc(var(--x) / var(--w) * -100%); top: calc(var(--y) / var(--h) * -100%); }
-.crop-row { --x: 24; --y: 116; --w: 1392; --h: 329; margin-top: 48px; }
-.crop-phone { --x: 419; --y: 104; --w: 270; --h: 480; width: min(100%, 340px); border-radius: 24px; }
+/* clips: five finished frames in one row; on a phone, the best four, two by two */
+.clip-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 48px; }
+.clip-row img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius); background: var(--fill); }
+.follow-shot { width: min(100%, 340px); justify-self: center; }
+.follow-shot img { width: 100%; border-radius: 24px; background: var(--fill); }
 .clips { margin-top: clamp(88px, 10vw, 144px); }
 .follow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 48px; margin-top: clamp(72px, 8vw, 120px); }
-.follow .crop-phone { justify-self: center; }
 .follow-text h3 { font-size: clamp(30px, 3.8vw, 52px); letter-spacing: -0.03em; line-height: 1.04; }
 .follow-text p { margin-top: 20px; max-width: 24em; font-size: clamp(19px, 1.7vw, 23px); line-height: 1.4; letter-spacing: -0.01em; color: var(--text-muted); text-wrap: pretty; }
 @media (max-width: 760px) {
-  .crop-row { --w: 587; margin-top: 36px; }
+  .clip-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 36px; }
+  .clip-row > :last-child { display: none; }
   .follow { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .follow .crop-phone { justify-self: start; width: min(78%, 300px); }
+  .follow-shot { width: 100%; }
   .follow-text { order: -1; }
 }
 
@@ -262,12 +262,6 @@ details p { margin-top: 10px; color: var(--text-muted); max-width: 36em; text-wr
 .install li::before { content: counter(step); display: block; margin-bottom: 28px; font: 400 14px/1.4 var(--mono); color: var(--text-muted); }
 .install p { margin-top: 10px; font-size: 16px; color: var(--text-muted); max-width: 26em; text-wrap: pretty; }
 @media (max-width: 760px) { .install { grid-template-columns: minmax(0, 1fr); gap: 32px; } .install li::before { margin-bottom: 12px; } }
-/* the .dmg's SHA-256 (latest.json): small, and whole on one click, to check a download with shasum */
-.checksum { margin-top: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font: 400 12px/1.5 var(--mono); color: var(--text-muted); }
-.checksum code { font: inherit; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; min-width: 0; }
-.checksum-copy { padding: 0 12px; height: 26px; border: 0; border-radius: 13px; background: var(--fill); color: var(--text); font: 500 12px var(--font); cursor: pointer; }
-.checksum-copy:hover { background: var(--fill-2); }
-
 /* release notes, footer */
 .notes .rows { font-size: 16px; color: var(--text-muted); }
 .notes .rows > * { padding: 16px 0; }
@@ -279,8 +273,21 @@ details p { margin-top: 10px; color: var(--text-muted); max-width: 36em; text-wr
 .foot-brand img:first-child { width: 233px; margin-left: -3px; }
 .foot-brand img:last-child { width: 242px; margin-right: -9px; }
 .foot-brand p { max-width: 24em; color: var(--text-muted); font-size: 16px; text-wrap: pretty; justify-self: center; }
-@media (max-width: 860px) { .foot-brand { grid-template-columns: minmax(0, 1fr); } .foot-brand p { justify-self: start; } .foot-brand img:last-child { margin-left: -9px; } }
-.foot-row { display: flex; flex-wrap: wrap; gap: 14px 28px; padding-top: 24px; padding-bottom: 40px; border-top: 1px solid var(--border); font-size: 15px; color: var(--text-muted); }
+@media (max-width: 860px) { .foot-brand { grid-template-columns: minmax(0, 1fr); } .foot-brand p { justify-self: start; } }
+/* a phone gets one logo, which names both, and its links in two even columns */
+@media (max-width: 640px) {
+  .foot-brand { gap: 24px; padding: 56px 0 40px; }
+  .foot-brand img:first-child { width: 200px; }
+  .foot-brand img:last-child { display: none; }
+}
+@media (min-width: 641px) and (max-width: 860px) { .foot-brand img:last-child { margin-left: -9px; } }
+.foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; padding-top: 24px; padding-bottom: 40px; border-top: 1px solid var(--border); font-size: 15px; color: var(--text-muted); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 14px 28px; }
+@media (max-width: 640px) {
+  .foot-row { flex-direction: column; gap: 20px; }
+  .foot-links { order: -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .foot-links a { padding: 11px 0; }
+}
 .foot a { color: var(--text-muted); text-decoration: none; }
 .foot a:hover { color: var(--text); text-decoration: underline; }
 

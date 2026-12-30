@@ -126,7 +126,7 @@
       "file": "export.jpg",
       "width": 2880,
       "height": 1800,
-      "alt": "The Export step: the set's start and end, sound, color and YouTube chapters, with the export buttons under them.",
+      "alt": "The Export step: the full video and the clips to pick from, the settings beside them, and the save button.",
       "variants": [
         {
           "file": "export.webp",
@@ -213,6 +213,20 @@
         {
           "file": "clip-1440.webp",
           "width": 1440,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-follow",
+      "file": "clip-follow.jpg",
+      "width": 527,
+      "height": 936,
+      "alt": "One clip in the app. A dashed box tracks the DJ, labeled Following the DJ.",
+      "variants": [
+        {
+          "file": "clip-follow.webp",
+          "width": 527,
           "type": "webp"
         }
       ]
@@ -327,6 +341,76 @@
         {
           "file": "cam-3-1440.webp",
           "width": 1440,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-tile-1",
+      "file": "clip-tile-1.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A vertical clip of the set, framed on the DJ.",
+      "variants": [
+        {
+          "file": "clip-tile-1.webp",
+          "width": 720,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-tile-2",
+      "file": "clip-tile-2.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A vertical clip of the set, framed on the DJ.",
+      "variants": [
+        {
+          "file": "clip-tile-2.webp",
+          "width": 720,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-tile-3",
+      "file": "clip-tile-3.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A vertical clip of the set, framed on the DJ.",
+      "variants": [
+        {
+          "file": "clip-tile-3.webp",
+          "width": 720,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-tile-4",
+      "file": "clip-tile-4.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A vertical clip of the set, framed on the DJ.",
+      "variants": [
+        {
+          "file": "clip-tile-4.webp",
+          "width": 720,
+          "type": "webp"
+        }
+      ]
+    },
+    {
+      "name": "clip-tile-5",
+      "file": "clip-tile-5.jpg",
+      "width": 720,
+      "height": 1280,
+      "alt": "A vertical clip of the set, framed on the DJ.",
+      "variants": [
+        {
+          "file": "clip-tile-5.webp",
+          "width": 720,
           "type": "webp"
         }
       ]

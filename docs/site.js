@@ -32,30 +32,6 @@ function showMeta(feed) {
   }
 }
 
-/** The .dmg's SHA-256 from the feed (64 hex characters, lower case), or "" when it has none. */
-function checksumOf(feed) {
-  const sha = feed && typeof feed.sha256 === "string" ? feed.sha256.trim().toLowerCase() : "";
-  return /^[0-9a-f]{64}$/.test(sha) ? sha : "";
-}
-
-/** Under the button: the checksum, selected whole on a click, and Copy. */
-function showChecksum(feed) {
-  const sha = checksumOf(feed);
-  const box = document.getElementById("checksum");
-  if (!sha || !box) return;
-  document.getElementById("checksum-value").textContent = sha;
-  const copy = document.getElementById("checksum-copy");
-  copy.addEventListener("click", () => {
-    const done = (word) => {
-      copy.textContent = word;
-      setTimeout(() => (copy.textContent = "Copy"), 2000);
-    };
-    if (navigator.clipboard) navigator.clipboard.writeText(sha).then(() => done("Copied"), () => done("Select it to copy"));
-    else done("Select it to copy");
-  });
-  box.hidden = false;
-}
-
 /**
  * The feed's download link, on the releases repo's current name. The feed keeps the old name on purpose
  * (older copies of the app accept only that one, and GitHub redirects it); the page's own buttons don't need it.
@@ -116,7 +92,6 @@ async function show() {
   // a phone or a PC keeps the link to the release's page: a tap there shouldn't fetch a 120 MB Mac disk image
   if (device !== "other") for (const id of ["download", "download-2"]) document.getElementById(id).href = downloadUrl(feed.url);
   showMeta(feed);
-  showChecksum(feed);
   const items = noteItems(feed);
   if (items.length) {
     document.getElementById("notes-title").textContent = `What's new in ${feed.version}`;
@@ -449,7 +424,7 @@ function steps() {
   seen.observe(list);
 }
 
-if (typeof module !== "undefined") module.exports = { camTag, checksumOf, clock, deviceKind, deviceNote, downloadUrl, formatSize, metaLine, nextStep, noteItems, setCaption, setClock, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
+if (typeof module !== "undefined") module.exports = { camTag, clock, deviceKind, deviceNote, downloadUrl, formatSize, metaLine, nextStep, noteItems, setCaption, setClock, setFacts, setStrip, stripLabel, usable, videoShouldPlay };
 else {
   show();
   showSet();
