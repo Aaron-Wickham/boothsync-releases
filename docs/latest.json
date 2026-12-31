@@ -1,12 +1,13 @@
 {
   "product": "BoothSync",
-  "version": "1.0.85",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.85/BoothSync-1.0.85-arm64.dmg",
-  "notes": "Fixed: when re-cutting a clip fails, BoothSync says so once, and Try again always re-cuts the clip. On a phone, the website shows the app's pictures whole, inside the page.",
-  "size": 119291812,
-  "sha256": "357f32893e930f804a81be9377ef1a0e7765b7f9736b167419bf20c10b3b3603",
+  "version": "1.0.88",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.88/BoothSync-1.0.88-arm64.dmg",
+  "notes": "After saving a video, BoothSync checks that every frame of your edit is in it, and tells you if any are missing. Fixed: when your cuts don't load, BoothSync says so once, with one Try again. The website has a privacy page and terms, linked at the bottom of the page.",
+  "size": 119330439,
+  "sha256": "19e4c2b378169e7e83be8c80322dbace078cff127fcba1bc780439824d917901",
   "items": [
-    "Fixed: when re-cutting a clip fails, BoothSync says so once, and Try again always re-cuts the clip.",
-    "On a phone, the website shows the app's pictures whole, inside the page."
+    "After saving a video, BoothSync checks that every frame of your edit is in it, and tells you if any are missing.",
+    "Fixed: when your cuts don't load, BoothSync says so once, with one Try again.",
+    "The website has a privacy page and terms, linked at the bottom of the page."
   ]
 }

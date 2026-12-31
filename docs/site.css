@@ -326,11 +326,12 @@ details p { margin-top: 10px; color: var(--text-muted); max-width: 36em; text-wr
 .foot a { color: var(--text-muted); text-decoration: none; }
 .foot a:hover { color: var(--text); text-decoration: underline; }
 
-/* the licenses page (licences.html, written by desktop/scripts/write-licences.js) */
+/* the pages of text: licences.html (written by desktop/scripts/write-licences.js), privacy.html, terms.html */
 .licences { padding-top: 56px; padding-bottom: 96px; max-width: 880px; }
 .licences h1 { font-size: clamp(32px, 4.2vw, 44px); }
 .licences h2 { font-size: 22px; letter-spacing: -0.01em; margin: 56px 0 14px; }
 .licences .lede { margin: 14px 0 0; }
+.licences .lede + p { margin-top: 20px; }
 .licences p { color: var(--text-muted); font-size: var(--t-small); margin: 0 0 14px; max-width: 720px; }
 .parts { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
 .parts li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 20px; padding: 14px 0; border-bottom: 1px solid var(--border); }
