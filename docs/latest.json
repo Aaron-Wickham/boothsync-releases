@@ -1,13 +1,16 @@
 {
   "product": "BoothSync",
-  "version": "1.0.88",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.88/BoothSync-1.0.88-arm64.dmg",
-  "notes": "After saving a video, BoothSync checks that every frame of your edit is in it, and tells you if any are missing. Fixed: when your cuts don't load, BoothSync says so once, with one Try again. The website has a privacy page and terms, linked at the bottom of the page.",
-  "size": 119330439,
-  "sha256": "19e4c2b378169e7e83be8c80322dbace078cff127fcba1bc780439824d917901",
+  "version": "1.0.91",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.91/BoothSync-1.0.91-arm64.dmg",
+  "notes": "Add the .insv files from an Insta360 straight from the card, or any 360 video as an MP4. BoothSync puts both lenses together itself. This hasn't been checked with a real camera's files yet, so try a short recording first. And 5 more.",
+  "size": 119413123,
+  "sha256": "4b3c65e7a3ec362aef987135fbd7aa302fda3674f1c3e5d6c965bd1d38037d72",
   "items": [
-    "After saving a video, BoothSync checks that every frame of your edit is in it, and tells you if any are missing.",
-    "Fixed: when your cuts don't load, BoothSync says so once, with one Try again.",
-    "The website has a privacy page and terms, linked at the bottom of the page."
+    "Add the .insv files from an Insta360 straight from the card, or any 360 video as an MP4. BoothSync puts both lenses together itself. This hasn't been checked with a real camera's files yet, so try a short recording first.",
+    "One 360 camera can give you up to eight angles. Each one cuts, colors and exports like a camera of its own.",
+    "Drag the picture to point an angle wherever you want. It can hold still, follow the DJ, or move from one view to another over a cut.",
+    "Aim a single cut or a clip its own way, while the others stay as they are.",
+    "Clips from a 360 camera are made in the clip's own shape, so upright clips stay sharp.",
+    "Premiere, Final Cut and Resolve get each 360 angle as a normal flat video."
   ]
 }

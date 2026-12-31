@@ -266,6 +266,7 @@ h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing:
 /* the rest of what it does: three across, two, then one */
 .also-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; margin-top: 40px; }
 .also-grid > * { padding: 20px 0 28px; border-top: 1px solid var(--border); }
+.also-grid > .wide { grid-column: 1 / -1; }
 .also dt { font-weight: 500; }
 .also dd { margin-top: 6px; font-size: var(--t-small); line-height: 1.5; color: var(--text-muted); text-wrap: pretty; }
 @media (max-width: 1000px) { .also-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
