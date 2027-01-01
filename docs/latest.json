@@ -1,17 +1,11 @@
 {
   "product": "BoothSync",
-  "version": "1.0.94",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.94/BoothSync-1.0.94-arm64.dmg",
-  "notes": "Finished one set of a night? Use its color, cuts, motion, sound, export and camera settings on the other sets in one go. Cuts a set already has stay where they are, and one Undo takes the settings off every set. And 5 more.",
-  "size": 119498794,
-  "sha256": "62975295fa5fc89b6edb8db066f050cd657a3ea65818b2b3dd1d929ac2f942e2",
+  "version": "1.0.96",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.96/BoothSync-1.0.96-arm64.dmg",
+  "notes": "The website shows how a whole night with several sets works, with pictures.",
+  "size": 119498623,
+  "sha256": "9c4cdc2f8ce596b9b862ccfe2827aa4edbfc74bdae59510cced960b81c40f285",
   "items": [
-    "Finished one set of a night? Use its color, cuts, motion, sound, export and camera settings on the other sets in one go.",
-    "Cuts a set already has stay where they are, and one Undo takes the settings off every set.",
-    "A mixer recording that your recorder split into several files is joined into one, even when each part is in its own folder.",
-    "Start with New set or New event, so it's clear you can do either.",
-    "An event is one card on the Projects home, with its sets inside it.",
-    "Film a whole night with several sets? Import everything once, line it up once, then mark where each set starts and ends. BoothSync makes a project for each set.",
-    "Sets can share the minutes where one DJ mixes into the next, and each set keeps only the cameras that filmed it."
+    "The website shows how a whole night with several sets works, with pictures."
   ]
 }

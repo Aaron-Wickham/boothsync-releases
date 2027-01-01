@@ -274,7 +274,44 @@
     </ol>
   </section>
 
-  <!-- 6. Looks: the same stretch of music, cut four ways -->
+  <!-- 6. A whole night: the event pictures are taken by hand from the demo set split in three (the release doesn't retake them) -->
+  <section class="wrap night" id="events" aria-labelledby="events-title">
+    <div class="head">
+      <h2 id="events-title">A whole night with several sets</h2>
+      <p class="lede">Choose New event and drop in everything from the night. BoothSync lines the cameras up once, then each set gets its own project.</p>
+    </div>
+    <figure class="night-main">
+      <div class="window shot">
+        <picture>
+          <source type="image/webp" srcset="shots/event-sets-1440.webp 1440w, shots/event-sets.webp 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+          <img src="shots/event-sets.jpg" srcset="shots/event-sets-1440.jpg 1440w, shots/event-sets.jpg 2880w" sizes="(min-width: 1360px) 1278px, (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Sets step of a night: three cameras side by side, and a timeline with three sets marked on one long recording. The sets overlap where one DJ mixes into the next." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <figcaption class="caption">Mark where each set starts and ends. Two sets can share the minutes where one DJ mixes into the next.</figcaption>
+    </figure>
+    <div class="night-pair">
+      <figure>
+        <div class="window shot">
+        <picture>
+          <source type="image/webp" srcset="shots/event-home-1440.webp 1440w, shots/event-home.webp 2880w" sizes="(min-width: 1360px) 623px, (min-width: 901px) calc(50vw - 56px), (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+          <img src="shots/event-home.jpg" srcset="shots/event-home-1440.jpg 1440w, shots/event-home.jpg 2880w" sizes="(min-width: 1360px) 623px, (min-width: 901px) calc(50vw - 56px), (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="The Projects page: one card for the night, Friday Night, with a picture of each of its three sets." loading="lazy" decoding="async">
+        </picture>
+      </div>
+        <figcaption><h3>One card for the night</h3><p>Each set shows how far along it is.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="window shot">
+        <picture>
+          <source type="image/webp" srcset="shots/event-apply-1440.webp 1440w, shots/event-apply.webp 2880w" sizes="(min-width: 1360px) 623px, (min-width: 901px) calc(50vw - 56px), (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)">
+          <img src="shots/event-apply.jpg" srcset="shots/event-apply-1440.jpg 1440w, shots/event-apply.jpg 2880w" sizes="(min-width: 1360px) 623px, (min-width: 901px) calc(50vw - 56px), (min-width: 641px) calc(100vw - 80px), calc(100vw - 40px)" width="2880" height="1800" alt="Use on other sets: the settings to copy from a finished set, and the sets to put them on." loading="lazy" decoding="async">
+        </picture>
+      </div>
+        <figcaption><h3>Edit one, then the rest</h3><p>Put a finished set's color, cuts, motion and sound settings on the other sets in one go.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7. Looks: the same stretch of music, cut four ways -->
   <section class="light looks" id="looks" aria-labelledby="looks-title">
   <div class="wrap">
     <h2 id="looks-title">Four Looks for the first cut</h2>
@@ -304,7 +341,7 @@
   </div>
   </section>
 
-  <!-- 7. The rest of what it does -->
+  <!-- 8. The rest of what it does -->
   <section class="wrap also" aria-labelledby="also-title">
     <h2 id="also-title">Also in BoothSync</h2>
     <dl class="also-grid">
@@ -324,7 +361,7 @@
     </dl>
   </section>
 
-  <!-- 8. Needs and questions -->
+  <!-- 9. Needs and questions -->
   <section class="wrap split needs" aria-labelledby="needs-title">
     <h2 id="needs-title">What you need</h2>
     <ul class="rows">
@@ -342,7 +379,8 @@
       <details><summary>macOS says it can't check the app</summary><p>BoothSync isn't signed with Apple yet. Open System Settings › Privacy &amp; Security and choose Open Anyway. You do this once for every update you install.</p></details>
       <details><summary>Does it upload anything?</summary><p>Not your footage or your music. All the work happens on your Mac. BoothSync goes online to check for a new version, to download its engine and what it needs to analyze music, and to read a SoundCloud tracklist if you give it a link. Song lookup is off unless you add your own AcoustID key. When you use it, BoothSync sends AcoustID your key and, for each unnamed song, a fingerprint of its sound and a length. A fingerprint is a string of numbers, not audio.</p></details>
       <details><summary>Which cameras work?</summary><p>Any camera that records sound, because BoothSync lines them up by that sound. Sets are tested on two and three cameras: GoPro HERO13 Black and DJI Osmo Pocket 3. Log footage from Sony, Canon, Nikon, Panasonic, Fujifilm, Blackmagic and other cameras can be turned into normal color too, but those haven't been checked on real clips yet. 360 video works too, as an MP4 or as an Insta360's own .insv files. That is new and hasn't been checked with a real camera's files yet.</p></details>
-      <details><summary>Can I film a whole night with several sets?</summary><p>Yes. Choose New event and drop in the whole night. BoothSync lines the cameras up once, you mark where each set starts and ends, and each set becomes its own project. Finish one, and its settings go on the others in one press. That is new, and hasn't been tried on a real event yet.</p></details>
+      <details><summary>Can I film a whole night with several sets?</summary><p>Yes. Choose New event and drop in the whole night. BoothSync lines the cameras up once, you mark where each set starts and ends, and each set becomes its own project. Finish one, and you can put its settings on the others in one go. This is new: so far it has been tested on recordings from one real night.</p></details>
+      <details><summary>My recorder split the night into several files</summary><p>That's fine. Drop them all in, and BoothSync joins them into one recording, even when each part is in its own folder. Cameras that split long recordings work the same way.</p></details>
       <details><summary>Do I need the mixer recording?</summary><p>Yes. Every camera is lined up with it, and it is the sound of the finished video.</p></details>
       <details><summary>Can I keep editing somewhere else?</summary><p>Yes. The Premiere export is tested in Premiere. The file for Resolve and Final Cut hasn't been tested inside those apps yet.</p></details>
       <details><summary>Is there a Windows or Intel version?</summary><p>No. BoothSync runs on Apple silicon Macs only.</p></details>
@@ -358,7 +396,7 @@
     </div>
   </section>
 
-  <!-- 9. Download: the page's last word, with the three things to do -->
+  <!-- 10. Download: the page's last word, with the three things to do -->
   <section class="light band" id="download-band" aria-labelledby="band-title">
     <div class="wrap">
       <div class="band-top">

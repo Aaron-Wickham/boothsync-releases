@@ -175,7 +175,7 @@ h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing:
 @media (max-width: 374px) { .grid { grid-template-columns: minmax(0, 1fr); } .tile { min-height: 96px; } }
 
 /* the set strip: the signature */
-.cams, .set, .clips, .how, .also, .faq { margin-top: var(--section); }
+.cams, .set, .clips, .how, .night, .also, .faq { margin-top: var(--section); }
 .set-facts { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 24px; font-variant-numeric: tabular-nums; }
 .set-facts span:first-child { color: var(--text); }
 .strip { position: relative; height: clamp(120px, 14vw, 200px); margin-top: 40px; border-radius: var(--radius); overflow: hidden; background: var(--fill); }
@@ -212,6 +212,15 @@ h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing:
   .tab { height: 48px; border-radius: var(--radius-tile); background: var(--fill); }
   .one-at-a-time .step-line { min-height: 2.8em; margin-bottom: 20px; }
 }
+
+/* a whole night: the Sets step large, then the two screens that go with it */
+.night-main { margin-top: 48px; }
+.night-main .caption { margin-top: 16px; }
+.night-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; margin-top: 64px; }
+.night-pair figcaption { margin-top: 20px; }
+.night-pair p { margin-top: 8px; color: var(--text-muted); text-wrap: pretty; }
+@media (max-width: 900px) { .night-pair { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .night-main { margin-top: 32px; } .night-pair { gap: 40px; margin-top: 40px; } }
 
 /* looks */
 .looks { margin-top: var(--section); padding: var(--section) 0; }
