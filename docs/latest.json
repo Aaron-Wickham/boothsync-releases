@@ -1,16 +1,17 @@
 {
   "product": "BoothSync",
-  "version": "1.0.91",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.91/BoothSync-1.0.91-arm64.dmg",
-  "notes": "Add the .insv files from an Insta360 straight from the card, or any 360 video as an MP4. BoothSync puts both lenses together itself. This hasn't been checked with a real camera's files yet, so try a short recording first. And 5 more.",
-  "size": 119413123,
-  "sha256": "4b3c65e7a3ec362aef987135fbd7aa302fda3674f1c3e5d6c965bd1d38037d72",
+  "version": "1.0.94",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v1.0.94/BoothSync-1.0.94-arm64.dmg",
+  "notes": "Finished one set of a night? Use its color, cuts, motion, sound, export and camera settings on the other sets in one go. Cuts a set already has stay where they are, and one Undo takes the settings off every set. And 5 more.",
+  "size": 119498794,
+  "sha256": "62975295fa5fc89b6edb8db066f050cd657a3ea65818b2b3dd1d929ac2f942e2",
   "items": [
-    "Add the .insv files from an Insta360 straight from the card, or any 360 video as an MP4. BoothSync puts both lenses together itself. This hasn't been checked with a real camera's files yet, so try a short recording first.",
-    "One 360 camera can give you up to eight angles. Each one cuts, colors and exports like a camera of its own.",
-    "Drag the picture to point an angle wherever you want. It can hold still, follow the DJ, or move from one view to another over a cut.",
-    "Aim a single cut or a clip its own way, while the others stay as they are.",
-    "Clips from a 360 camera are made in the clip's own shape, so upright clips stay sharp.",
-    "Premiere, Final Cut and Resolve get each 360 angle as a normal flat video."
+    "Finished one set of a night? Use its color, cuts, motion, sound, export and camera settings on the other sets in one go.",
+    "Cuts a set already has stay where they are, and one Undo takes the settings off every set.",
+    "A mixer recording that your recorder split into several files is joined into one, even when each part is in its own folder.",
+    "Start with New set or New event, so it's clear you can do either.",
+    "An event is one card on the Projects home, with its sets inside it.",
+    "Film a whole night with several sets? Import everything once, line it up once, then mark where each set starts and ends. BoothSync makes a project for each set.",
+    "Sets can share the minutes where one DJ mixes into the next, and each set keeps only the cameras that filmed it."
   ]
 }
